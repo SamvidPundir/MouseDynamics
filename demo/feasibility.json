@@ -1,0 +1,35 @@
+{
+  "models": [
+    "gbm"
+  ],
+  "note": "Demo feasibility check: does sliding-window web-task scoring separate humans from bots?",
+  "phase1_test_windows": {
+    "gbm": {
+      "0.5": {
+        "auc": 0.9778120049058884,
+        "human_windows": 587,
+        "bot_windows": 657,
+        "human_p95": 0.90835273150718,
+        "bot_median": 0.9997944973196372
+      },
+      "1": {
+        "auc": 0.9798031677846778,
+        "human_windows": 594,
+        "bot_windows": 649,
+        "human_p95": 0.7778312237245042,
+        "bot_median": 0.9998387749465183
+      },
+      "2": {
+        "auc": 0.9836229135889577,
+        "human_windows": 589,
+        "bot_windows": 616,
+        "human_p95": 0.25103158508016715,
+        "bot_median": 0.9998521845865549
+      }
+    }
+  },
+  "phase1_test_sessions": {
+    "humans": 15,
+    "bots": 30
+  }
+}

@@ -1,0 +1,581 @@
+{
+  "note": "Summarise the component ablations (MIM-Net: time encoding, absolute x/y,\ncontrastive loss; MoPE-Net: motor prior).\n\nMIM-Net (results/mimnet_ablation_v3/seed_*/): 15% web data, 3-fold user-grouped\nCV, 3 seeds. For each setting we report mean +- sd over seeds of the same-domain\nAUC, the timing-stress AUC and the cross-domain DELBOT AUC, plus the paired\ndifference to the base model of the same seed (same folds, same data).\n\nMoPE-Net (results/multitask_mope/): leave-one-generator-out on DELBOT, seed 0,\n5 folds; v2 (seed_0.json) vs no_pretrain vs no_prior.",
+  "mimnet": {
+    "gated_cls": {
+      "base": {
+        "seeds": 3,
+        "same_domain": {
+          "mean": 0.9844358734611189,
+          "sd": 0.008590632448905773,
+          "delta_vs_base_mean": 0.0,
+          "delta_vs_base_sd": 0.0,
+          "per_seed": [
+            0.9844,
+            0.9759,
+            0.9931
+          ]
+        },
+        "timing_stress": {
+          "mean": 0.9641195972497729,
+          "sd": 0.008703113541528636,
+          "delta_vs_base_mean": 0.0,
+          "delta_vs_base_sd": 0.0,
+          "per_seed": [
+            0.9618,
+            0.9568,
+            0.9738
+          ]
+        },
+        "delbot": {
+          "mean": 0.518945596901189,
+          "sd": 0.06457611705757367,
+          "delta_vs_base_mean": 0.0,
+          "delta_vs_base_sd": 0.0,
+          "per_seed": [
+            0.4786,
+            0.4849,
+            0.5934
+          ]
+        }
+      },
+      "t2v_none": {
+        "seeds": 3,
+        "same_domain": {
+          "mean": 0.9790868006856787,
+          "sd": 0.012243897431679631,
+          "delta_vs_base_mean": -0.005349072775440204,
+          "delta_vs_base_sd": 0.010408918563485579,
+          "per_seed": [
+            0.9909,
+            0.9664,
+            0.98
+          ]
+        },
+        "timing_stress": {
+          "mean": 0.9596620003892357,
+          "sd": 0.013423787849728685,
+          "delta_vs_base_mean": -0.004457596860537223,
+          "delta_vs_base_sd": 0.010700937658255614,
+          "per_seed": [
+            0.9694,
+            0.9444,
+            0.9652
+          ]
+        },
+        "delbot": {
+          "mean": 0.5312626086549427,
+          "sd": 0.02786122064193479,
+          "delta_vs_base_mean": 0.012317011753753623,
+          "delta_vs_base_sd": 0.04024859286602516,
+          "per_seed": [
+            0.5048,
+            0.5286,
+            0.5604
+          ]
+        }
+      },
+      "t2v_index": {
+        "seeds": 3,
+        "same_domain": {
+          "mean": 0.9678393330216611,
+          "sd": 0.021868511413896768,
+          "delta_vs_base_mean": -0.016596540439457685,
+          "delta_vs_base_sd": 0.016879048489023905,
+          "per_seed": [
+            0.9855,
+            0.9434,
+            0.9747
+          ]
+        },
+        "timing_stress": {
+          "mean": 0.9294742694875732,
+          "sd": 0.04321956256947378,
+          "delta_vs_base_mean": -0.03464532776219972,
+          "delta_vs_base_sd": 0.037711661764886835,
+          "per_seed": [
+            0.9563,
+            0.8796,
+            0.9525
+          ]
+        },
+        "delbot": {
+          "mean": 0.5241540976794883,
+          "sd": 0.030912719053052037,
+          "delta_vs_base_mean": 0.0052085007782993005,
+          "delta_vs_base_sd": 0.04630846704849422,
+          "per_seed": [
+            0.5297,
+            0.4909,
+            0.5519
+          ]
+        }
+      },
+      "noxy": {
+        "seeds": 3,
+        "same_domain": {
+          "mean": 0.983025557113916,
+          "sd": 0.004234633476764486,
+          "delta_vs_base_mean": -0.001410316347202752,
+          "delta_vs_base_sd": 0.010297699023128602,
+          "per_seed": [
+            0.9782,
+            0.9863,
+            0.9846
+          ]
+        },
+        "timing_stress": {
+          "mean": 0.9545289087978541,
+          "sd": 0.03496260376418435,
+          "delta_vs_base_mean": -0.009590688451918794,
+          "delta_vs_base_sd": 0.03413093592756305,
+          "per_seed": [
+            0.9142,
+            0.9753,
+            0.9741
+          ]
+        },
+        "delbot": {
+          "mean": 0.568624008935782,
+          "sd": 0.027243372842448085,
+          "delta_vs_base_mean": 0.049678412034592966,
+          "delta_vs_base_sd": 0.0465122756689129,
+          "per_seed": [
+            0.5388,
+            0.5749,
+            0.5922
+          ]
+        }
+      },
+      "nocon": {
+        "seeds": 3,
+        "same_domain": {
+          "mean": 0.984505999688328,
+          "sd": 0.014829925526385493,
+          "delta_vs_base_mean": 7.012622720903305e-05,
+          "delta_vs_base_sd": 0.006751478170974699,
+          "per_seed": [
+            0.9883,
+            0.9682,
+            0.9971
+          ]
+        },
+        "timing_stress": {
+          "mean": 0.963756703814826,
+          "sd": 0.016906592987573955,
+          "delta_vs_base_mean": -0.00036289343494677606,
+          "delta_vs_base_sd": 0.009791286547910385,
+          "per_seed": [
+            0.9678,
+            0.9452,
+            0.9783
+          ]
+        },
+        "delbot": {
+          "mean": 0.49582152835376636,
+          "sd": 0.035296519305619715,
+          "delta_vs_base_mean": -0.023124068547422754,
+          "delta_vs_base_sd": 0.030307829708789227,
+          "per_seed": [
+            0.4796,
+            0.4715,
+            0.5363
+          ]
+        }
+      }
+    },
+    "raw_cls": {
+      "base": {
+        "seeds": 3,
+        "same_domain": {
+          "mean": 0.8799653264765467,
+          "sd": 0.04930543121832116,
+          "delta_vs_base_mean": 0.0,
+          "delta_vs_base_sd": 0.0,
+          "per_seed": [
+            0.9319,
+            0.8338,
+            0.8742
+          ]
+        },
+        "timing_stress": {
+          "mean": 0.8267353580172304,
+          "sd": 0.05859719810980312,
+          "delta_vs_base_mean": 0.0,
+          "delta_vs_base_sd": 0.0,
+          "per_seed": [
+            0.8679,
+            0.7596,
+            0.8527
+          ]
+        },
+        "delbot": {
+          "mean": 0.6324361980522327,
+          "sd": 0.04623912957345117,
+          "delta_vs_base_mean": 0.0,
+          "delta_vs_base_sd": 0.0,
+          "per_seed": [
+            0.6406,
+            0.5827,
+            0.6741
+          ]
+        }
+      },
+      "t2v_none": {
+        "seeds": 3,
+        "same_domain": {
+          "mean": 0.905352968676952,
+          "sd": 0.07190507129427152,
+          "delta_vs_base_mean": 0.025387642200405163,
+          "delta_vs_base_sd": 0.11548876229491285,
+          "per_seed": [
+            0.8241,
+            0.9312,
+            0.9607
+          ]
+        },
+        "timing_stress": {
+          "mean": 0.8304140397112563,
+          "sd": 0.10230815804873793,
+          "delta_vs_base_mean": 0.0036786816940257427,
+          "delta_vs_base_sd": 0.13020302113544172,
+          "per_seed": [
+            0.7214,
+            0.8455,
+            0.9244
+          ]
+        },
+        "delbot": {
+          "mean": 0.5648047019823856,
+          "sd": 0.07324172728069128,
+          "delta_vs_base_mean": -0.06763149606984714,
+          "delta_vs_base_sd": 0.032536900773363006,
+          "per_seed": [
+            0.6028,
+            0.4804,
+            0.6112
+          ]
+        }
+      },
+      "t2v_index": {
+        "seeds": 3,
+        "same_domain": {
+          "mean": 0.9783426834969613,
+          "sd": 0.008508480327024313,
+          "delta_vs_base_mean": 0.0983773570204145,
+          "delta_vs_base_sd": 0.04105441033247674,
+          "per_seed": [
+            0.9862,
+            0.9693,
+            0.9795
+          ]
+        },
+        "timing_stress": {
+          "mean": 0.9278629632821422,
+          "sd": 0.00450349615907619,
+          "delta_vs_base_mean": 0.10112760526491171,
+          "delta_vs_base_sd": 0.05410262420023954,
+          "per_seed": [
+            0.9313,
+            0.9228,
+            0.9296
+          ]
+        },
+        "delbot": {
+          "mean": 0.5566983544474077,
+          "sd": 0.006541377896562703,
+          "delta_vs_base_mean": -0.07573784360482512,
+          "delta_vs_base_sd": 0.04157277553305022,
+          "per_seed": [
+            0.5526,
+            0.5532,
+            0.5642
+          ]
+        }
+      },
+      "noxy": {
+        "seeds": 3,
+        "same_domain": {
+          "mean": 0.7927964781050335,
+          "sd": 0.07933663799520718,
+          "delta_vs_base_mean": -0.08716884837151322,
+          "delta_vs_base_sd": 0.12853325089252587,
+          "per_seed": [
+            0.7063,
+            0.8623,
+            0.8098
+          ]
+        },
+        "timing_stress": {
+          "mean": 0.6624397275429478,
+          "sd": 0.08568977048108523,
+          "delta_vs_base_mean": -0.16429563047428264,
+          "delta_vs_base_sd": 0.07008107956946291,
+          "per_seed": [
+            0.6338,
+            0.5947,
+            0.7588
+          ]
+        },
+        "delbot": {
+          "mean": 0.4942914002287386,
+          "sd": 0.022104798765932396,
+          "delta_vs_base_mean": -0.13814479782349423,
+          "delta_vs_base_sd": 0.06460967438968021,
+          "per_seed": [
+            0.4749,
+            0.5183,
+            0.4897
+          ]
+        }
+      },
+      "nocon": {
+        "seeds": 3,
+        "same_domain": {
+          "mean": 0.8389512233130746,
+          "sd": 0.08186512151098321,
+          "delta_vs_base_mean": -0.04101410316347209,
+          "delta_vs_base_sd": 0.10095812121651325,
+          "per_seed": [
+            0.866,
+            0.9039,
+            0.747
+          ]
+        },
+        "timing_stress": {
+          "mean": 0.8039003519867025,
+          "sd": 0.0636310663239281,
+          "delta_vs_base_mean": -0.022835006030527943,
+          "delta_vs_base_sd": 0.11059436901762171,
+          "per_seed": [
+            0.8204,
+            0.8576,
+            0.7336
+          ]
+        },
+        "delbot": {
+          "mean": 0.5966503347456259,
+          "sd": 0.02198319617875501,
+          "delta_vs_base_mean": -0.035785863306606935,
+          "delta_vs_base_sd": 0.05418505988130604,
+          "per_seed": [
+            0.6208,
+            0.5912,
+            0.5779
+          ]
+        }
+      }
+    }
+  },
+  "mope": {
+    "v2": {
+      "gan": {
+        "0.5": {
+          "roc_auc": 0.262,
+          "tpr": 0.088,
+          "fpr": 0.05,
+          "bots": 685
+        }
+      },
+      "naturalmousemotion": {
+        "0.5": {
+          "roc_auc": 0.829,
+          "tpr": 0.274,
+          "fpr": 0.018,
+          "bots": 234
+        },
+        "1": {
+          "roc_auc": 0.864,
+          "tpr": 0.38,
+          "fpr": 0.049,
+          "bots": 234
+        },
+        "2": {
+          "roc_auc": 0.873,
+          "tpr": 0.517,
+          "fpr": 0.097,
+          "bots": 234
+        }
+      },
+      "pyhm": {
+        "0.5": {
+          "roc_auc": 0.922,
+          "tpr": 0.509,
+          "fpr": 0.034,
+          "bots": 53
+        },
+        "1": {
+          "roc_auc": 0.94,
+          "tpr": 0.773,
+          "fpr": 0.045,
+          "bots": 44
+        },
+        "2": {
+          "roc_auc": 0.884,
+          "tpr": 0.875,
+          "fpr": 0.073,
+          "bots": 8
+        }
+      },
+      "pynput": {
+        "0.5": {
+          "roc_auc": 0.747,
+          "tpr": 0.42,
+          "fpr": 0.044,
+          "bots": 352
+        },
+        "1": {
+          "roc_auc": 0.736,
+          "tpr": 0.353,
+          "fpr": 0.05,
+          "bots": 309
+        },
+        "2": {
+          "roc_auc": 0.776,
+          "tpr": 0.314,
+          "fpr": 0.039,
+          "bots": 229
+        }
+      }
+    },
+    "no_pretrain": {
+      "gan": {
+        "0.5": {
+          "roc_auc": 0.349,
+          "tpr": 0.109,
+          "fpr": 0.063,
+          "bots": 685
+        }
+      },
+      "naturalmousemotion": {
+        "0.5": {
+          "roc_auc": 0.768,
+          "tpr": 0.462,
+          "fpr": 0.072,
+          "bots": 234
+        },
+        "1": {
+          "roc_auc": 0.663,
+          "tpr": 0.244,
+          "fpr": 0.033,
+          "bots": 234
+        },
+        "2": {
+          "roc_auc": 0.511,
+          "tpr": 0.137,
+          "fpr": 0.05,
+          "bots": 234
+        }
+      },
+      "pyhm": {
+        "0.5": {
+          "roc_auc": 0.925,
+          "tpr": 0.698,
+          "fpr": 0.08,
+          "bots": 53
+        },
+        "1": {
+          "roc_auc": 0.97,
+          "tpr": 0.75,
+          "fpr": 0.041,
+          "bots": 44
+        },
+        "2": {
+          "roc_auc": 0.977,
+          "tpr": 0.875,
+          "fpr": 0.081,
+          "bots": 8
+        }
+      },
+      "pynput": {
+        "0.5": {
+          "roc_auc": 0.746,
+          "tpr": 0.548,
+          "fpr": 0.089,
+          "bots": 352
+        },
+        "1": {
+          "roc_auc": 0.711,
+          "tpr": 0.443,
+          "fpr": 0.054,
+          "bots": 309
+        },
+        "2": {
+          "roc_auc": 0.699,
+          "tpr": 0.45,
+          "fpr": 0.073,
+          "bots": 229
+        }
+      }
+    },
+    "no_prior": {
+      "gan": {
+        "0.5": {
+          "roc_auc": 0.183,
+          "tpr": 0.092,
+          "fpr": 0.067,
+          "bots": 685
+        }
+      },
+      "naturalmousemotion": {
+        "0.5": {
+          "roc_auc": 0.825,
+          "tpr": 0.615,
+          "fpr": 0.114,
+          "bots": 234
+        },
+        "1": {
+          "roc_auc": 0.761,
+          "tpr": 0.252,
+          "fpr": 0.05,
+          "bots": 234
+        },
+        "2": {
+          "roc_auc": 0.625,
+          "tpr": 0.128,
+          "fpr": 0.039,
+          "bots": 234
+        }
+      },
+      "pyhm": {
+        "0.5": {
+          "roc_auc": 0.587,
+          "tpr": 0.151,
+          "fpr": 0.105,
+          "bots": 53
+        },
+        "1": {
+          "roc_auc": 0.484,
+          "tpr": 0.0,
+          "fpr": 0.054,
+          "bots": 44
+        },
+        "2": {
+          "roc_auc": 0.425,
+          "tpr": 0.0,
+          "fpr": 0.06,
+          "bots": 8
+        }
+      },
+      "pynput": {
+        "0.5": {
+          "roc_auc": 0.7,
+          "tpr": 0.418,
+          "fpr": 0.088,
+          "bots": 352
+        },
+        "1": {
+          "roc_auc": 0.639,
+          "tpr": 0.149,
+          "fpr": 0.066,
+          "bots": 309
+        },
+        "2": {
+          "roc_auc": 0.465,
+          "tpr": 0.122,
+          "fpr": 0.087,
+          "bots": 229
+        }
+      }
+    }
+  }
+}

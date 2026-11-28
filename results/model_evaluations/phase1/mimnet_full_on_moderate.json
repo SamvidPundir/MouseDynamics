@@ -1,0 +1,232 @@
+{
+  "model": "MIM-Net",
+  "metrics_at_0_5": {
+    "threshold": 0.5,
+    "accuracy": 1.0,
+    "balanced_accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "roc_auc": 1.0,
+    "pr_auc": 1.0,
+    "confusion_matrix": [
+      [
+        15,
+        0
+      ],
+      [
+        0,
+        15
+      ]
+    ]
+  },
+  "metrics_at_validation_threshold": {
+    "threshold": 0.5,
+    "accuracy": 1.0,
+    "balanced_accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "roc_auc": 1.0,
+    "pr_auc": 1.0,
+    "confusion_matrix": [
+      [
+        15,
+        0
+      ],
+      [
+        0,
+        15
+      ]
+    ]
+  },
+  "thresholds": {
+    "classification_validation_selected": 0.5
+  },
+  "evaluated_sessions": 30,
+  "evaluated_humans": 15,
+  "evaluated_bots": 15,
+  "skipped_sessions": {},
+  "predictions": {
+    "g2gh9qmk9krld14h5uojlg7g10": {
+      "true_label": 0,
+      "p_bot": 0.24167987289307993,
+      "predicted_at_0_5": 0,
+      "predicted_at_validation_threshold": 0
+    },
+    "kaodsjbnqm7umgfvao63d3rihb": {
+      "true_label": 0,
+      "p_bot": 0.23421042168942782,
+      "predicted_at_0_5": 0,
+      "predicted_at_validation_threshold": 0
+    },
+    "1aqgqrcuurlmvvbbpirvsh7e53": {
+      "true_label": 0,
+      "p_bot": 0.2336831808400651,
+      "predicted_at_0_5": 0,
+      "predicted_at_validation_threshold": 0
+    },
+    "igbeqcjnbst8afmoi4sg6tn669": {
+      "true_label": 0,
+      "p_bot": 0.2340413815700091,
+      "predicted_at_0_5": 0,
+      "predicted_at_validation_threshold": 0
+    },
+    "vopb1c4o3o2dpsov8jinbbou5h": {
+      "true_label": 0,
+      "p_bot": 0.23388482726735177,
+      "predicted_at_0_5": 0,
+      "predicted_at_validation_threshold": 0
+    },
+    "mlrcehe439iiene6e485tni66i": {
+      "true_label": 0,
+      "p_bot": 0.23655769464216733,
+      "predicted_at_0_5": 0,
+      "predicted_at_validation_threshold": 0
+    },
+    "ss0e28413uif2hd88q186t7tj8": {
+      "true_label": 0,
+      "p_bot": 0.2340488187828154,
+      "predicted_at_0_5": 0,
+      "predicted_at_validation_threshold": 0
+    },
+    "i49goovgc8d214dbipv8o6504l": {
+      "true_label": 0,
+      "p_bot": 0.23444613357921978,
+      "predicted_at_0_5": 0,
+      "predicted_at_validation_threshold": 0
+    },
+    "8ikvavmgf5jc51c5goirm6gd5i": {
+      "true_label": 0,
+      "p_bot": 0.2336187277261804,
+      "predicted_at_0_5": 0,
+      "predicted_at_validation_threshold": 0
+    },
+    "euj4q1fvb0h7sgca0ngnkb88gs": {
+      "true_label": 0,
+      "p_bot": 0.23352785316797403,
+      "predicted_at_0_5": 0,
+      "predicted_at_validation_threshold": 0
+    },
+    "0oa2dua3mli7mrr32c0gd4o0i2": {
+      "true_label": 0,
+      "p_bot": 0.23401439054445786,
+      "predicted_at_0_5": 0,
+      "predicted_at_validation_threshold": 0
+    },
+    "nkoa2dl20gbqn2vrse8rol2vr6": {
+      "true_label": 0,
+      "p_bot": 0.23415982542615948,
+      "predicted_at_0_5": 0,
+      "predicted_at_validation_threshold": 0
+    },
+    "7jbhkuigmbeo5m7ei6h4eefrmk": {
+      "true_label": 0,
+      "p_bot": 0.23389209620654583,
+      "predicted_at_0_5": 0,
+      "predicted_at_validation_threshold": 0
+    },
+    "ognvhdn35j9b11cnclf6ej5gsj": {
+      "true_label": 0,
+      "p_bot": 0.2337617488577962,
+      "predicted_at_0_5": 0,
+      "predicted_at_validation_threshold": 0
+    },
+    "dpo8vpnhg6ca53pj9di78t9513": {
+      "true_label": 0,
+      "p_bot": 0.23553243093192577,
+      "predicted_at_0_5": 0,
+      "predicted_at_validation_threshold": 0
+    },
+    "jfmilo33fin84baeh3k6bcnh3v": {
+      "true_label": 1,
+      "p_bot": 0.8168396237823699,
+      "predicted_at_0_5": 1,
+      "predicted_at_validation_threshold": 1
+    },
+    "6gftqgk6qqkipsecbrvk0mtr5h": {
+      "true_label": 1,
+      "p_bot": 0.8548893705010414,
+      "predicted_at_0_5": 1,
+      "predicted_at_validation_threshold": 1
+    },
+    "84q2klr0foifmc69684fjvafqa": {
+      "true_label": 1,
+      "p_bot": 0.8533547231645295,
+      "predicted_at_0_5": 1,
+      "predicted_at_validation_threshold": 1
+    },
+    "scep2a1a2l1tjoc5dqlche5mqq": {
+      "true_label": 1,
+      "p_bot": 0.85357443185953,
+      "predicted_at_0_5": 1,
+      "predicted_at_validation_threshold": 1
+    },
+    "qg5jilensjo45f7koo4cvrouqn": {
+      "true_label": 1,
+      "p_bot": 0.8443849374682216,
+      "predicted_at_0_5": 1,
+      "predicted_at_validation_threshold": 1
+    },
+    "kd4h7t2e50hpl0uv1pdbcsoe4n": {
+      "true_label": 1,
+      "p_bot": 0.8553443125316075,
+      "predicted_at_0_5": 1,
+      "predicted_at_validation_threshold": 1
+    },
+    "sjr20ddno9sftolk2ofmqoskmf": {
+      "true_label": 1,
+      "p_bot": 0.8528081337610881,
+      "predicted_at_0_5": 1,
+      "predicted_at_validation_threshold": 1
+    },
+    "5hv5h86d5hnph965gtsjskmtu0": {
+      "true_label": 1,
+      "p_bot": 0.8540118790808178,
+      "predicted_at_0_5": 1,
+      "predicted_at_validation_threshold": 1
+    },
+    "2s8fa1s8oe1rqsf0ddm7m9q7da": {
+      "true_label": 1,
+      "p_bot": 0.8302124463953078,
+      "predicted_at_0_5": 1,
+      "predicted_at_validation_threshold": 1
+    },
+    "qb9nte3m02m5iennt4e7mg7caf": {
+      "true_label": 1,
+      "p_bot": 0.8328024499556598,
+      "predicted_at_0_5": 1,
+      "predicted_at_validation_threshold": 1
+    },
+    "0ht0u328t4mkgi01sp7mm07e01": {
+      "true_label": 1,
+      "p_bot": 0.8336732238531113,
+      "predicted_at_0_5": 1,
+      "predicted_at_validation_threshold": 1
+    },
+    "r4qbc8d0f23m1oi2jeplnl7k3q": {
+      "true_label": 1,
+      "p_bot": 0.855637203244602,
+      "predicted_at_0_5": 1,
+      "predicted_at_validation_threshold": 1
+    },
+    "dne20ji4gjh7i5k19nueps0biu": {
+      "true_label": 1,
+      "p_bot": 0.8357410884421804,
+      "predicted_at_0_5": 1,
+      "predicted_at_validation_threshold": 1
+    },
+    "u89p7qigo3rvvgm0vgs06hk8sc": {
+      "true_label": 1,
+      "p_bot": 0.8549643998796289,
+      "predicted_at_0_5": 1,
+      "predicted_at_validation_threshold": 1
+    },
+    "0sejj3er3n0v1sfjv2jbnhaav4": {
+      "true_label": 1,
+      "p_bot": 0.8513250874310005,
+      "predicted_at_0_5": 1,
+      "predicted_at_validation_threshold": 1
+    }
+  }
+}

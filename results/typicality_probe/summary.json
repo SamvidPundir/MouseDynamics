@@ -1,0 +1,3686 @@
+{
+  "A": {
+    "seeds": [
+      0
+    ],
+    "spec": {
+      "delbot_reference": false,
+      "strokes": false
+    },
+    "delbot": {
+      "0.5": {
+        "full_auc": {
+          "mean": 0.556,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_abs_auc": {
+          "mean": 0.553,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_human_mean_z": {
+          "mean": 0.028,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_per_generator": {
+          "gan": {
+            "auc": {
+              "mean": 0.629,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": 0.031,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "naturalmousemotion": {
+            "auc": {
+              "mean": 0.451,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": 0.009,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "pyhm": {
+            "auc": {
+              "mean": 0.689,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": 0.036,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "pynput": {
+            "auc": {
+              "mean": 0.464,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": 0.011,
+              "sd": 0.0,
+              "n": 1
+            }
+          }
+        },
+        "xy_auc": {
+          "mean": 0.546,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_abs_auc": {
+          "mean": 0.549,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_human_mean_z": {
+          "mean": 0.01,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_per_generator": {
+          "gan": {
+            "auc": {
+              "mean": 0.629,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": 0.016,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "naturalmousemotion": {
+            "auc": {
+              "mean": 0.387,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": -0.003,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "pyhm": {
+            "auc": {
+              "mean": 0.816,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": 0.037,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "pynput": {
+            "auc": {
+              "mean": 0.449,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": 0.004,
+              "sd": 0.0,
+              "n": 1
+            }
+          }
+        },
+        "dt_auc": {
+          "mean": 0.598,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_abs_auc": {
+          "mean": 0.633,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_human_mean_z": {
+          "mean": 0.176,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_per_generator": {
+          "gan": {
+            "auc": {
+              "mean": 0.682,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": 0.154,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "naturalmousemotion": {
+            "auc": {
+              "mean": 0.606,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": 0.114,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "pyhm": {
+            "auc": {
+              "mean": 0.194,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": -0.006,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "pynput": {
+            "auc": {
+              "mean": 0.489,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": 0.067,
+              "sd": 0.0,
+              "n": 1
+            }
+          }
+        },
+        "humans": 468,
+        "bots": 1323
+      },
+      "1": {
+        "full_auc": {
+          "mean": 0.519,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_abs_auc": {
+          "mean": 0.477,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_human_mean_z": {
+          "mean": 0.021,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_per_generator": {
+          "naturalmousemotion": {
+            "auc": {
+              "mean": 0.538,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": 0.014,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "pyhm": {
+            "auc": {
+              "mean": 0.714,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": 0.035,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "pynput": {
+            "auc": {
+              "mean": 0.476,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": 0.006,
+              "sd": 0.0,
+              "n": 1
+            }
+          }
+        },
+        "xy_auc": {
+          "mean": 0.485,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_abs_auc": {
+          "mean": 0.452,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_human_mean_z": {
+          "mean": 0.007,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_per_generator": {
+          "naturalmousemotion": {
+            "auc": {
+              "mean": 0.457,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": -0.002,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "pyhm": {
+            "auc": {
+              "mean": 0.832,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": 0.038,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "pynput": {
+            "auc": {
+              "mean": 0.456,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": 0.001,
+              "sd": 0.0,
+              "n": 1
+            }
+          }
+        },
+        "dt_auc": {
+          "mean": 0.523,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_abs_auc": {
+          "mean": 0.566,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_human_mean_z": {
+          "mean": 0.131,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_per_generator": {
+          "naturalmousemotion": {
+            "auc": {
+              "mean": 0.658,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": 0.13,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "pyhm": {
+            "auc": {
+              "mean": 0.108,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": -0.029,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "pynput": {
+            "auc": {
+              "mean": 0.48,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": 0.056,
+              "sd": 0.0,
+              "n": 1
+            }
+          }
+        },
+        "humans": 405,
+        "bots": 587
+      },
+      "2": {
+        "full_auc": {
+          "mean": 0.572,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_abs_auc": {
+          "mean": 0.47,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_human_mean_z": {
+          "mean": 0.007,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_per_generator": {
+          "naturalmousemotion": {
+            "auc": {
+              "mean": 0.642,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": 0.019,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "pyhm": {
+            "auc": {
+              "mean": 0.741,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": 0.032,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "pynput": {
+            "auc": {
+              "mean": 0.494,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": -0.002,
+              "sd": 0.0,
+              "n": 1
+            }
+          }
+        },
+        "xy_auc": {
+          "mean": 0.551,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_abs_auc": {
+          "mean": 0.4,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_human_mean_z": {
+          "mean": -0.001,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_per_generator": {
+          "naturalmousemotion": {
+            "auc": {
+              "mean": 0.589,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": -0.002,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "pyhm": {
+            "auc": {
+              "mean": 0.871,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": 0.036,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "pynput": {
+            "auc": {
+              "mean": 0.5,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": -0.005,
+              "sd": 0.0,
+              "n": 1
+            }
+          }
+        },
+        "dt_auc": {
+          "mean": 0.618,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_abs_auc": {
+          "mean": 0.512,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_human_mean_z": {
+          "mean": 0.076,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_per_generator": {
+          "naturalmousemotion": {
+            "auc": {
+              "mean": 0.725,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": 0.14,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "pyhm": {
+            "auc": {
+              "mean": 0.018,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": -0.041,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "pynput": {
+            "auc": {
+              "mean": 0.529,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": 0.027,
+              "sd": 0.0,
+              "n": 1
+            }
+          }
+        },
+        "humans": 196,
+        "bots": 471
+      },
+      "5": {
+        "full_auc": {
+          "mean": 0.583,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_abs_auc": {
+          "mean": 0.321,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_human_mean_z": {
+          "mean": 0.009,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_per_generator": {
+          "naturalmousemotion": {
+            "auc": {
+              "mean": 0.652,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": 0.016,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "pynput": {
+            "auc": {
+              "mean": 0.457,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": -0.012,
+              "sd": 0.0,
+              "n": 1
+            }
+          }
+        },
+        "xy_auc": {
+          "mean": 0.58,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_abs_auc": {
+          "mean": 0.143,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_human_mean_z": {
+          "mean": 0.004,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_per_generator": {
+          "naturalmousemotion": {
+            "auc": {
+              "mean": 0.63,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": -0.002,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "pynput": {
+            "auc": {
+              "mean": 0.488,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": -0.012,
+              "sd": 0.0,
+              "n": 1
+            }
+          }
+        },
+        "dt_auc": {
+          "mean": 0.575,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_abs_auc": {
+          "mean": 0.579,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_human_mean_z": {
+          "mean": 0.052,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_per_generator": {
+          "naturalmousemotion": {
+            "auc": {
+              "mean": 0.704,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": 0.127,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "pynput": {
+            "auc": {
+              "mean": 0.342,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": -0.003,
+              "sd": 0.0,
+              "n": 1
+            }
+          }
+        },
+        "humans": 26,
+        "bots": 338
+      }
+    },
+    "phase1_test": {
+      "0.5": {
+        "full_auc": {
+          "mean": 0.057,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_abs_auc": {
+          "mean": 0.64,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_human_mean_z": {
+          "mean": 0.01,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_bot_mean_z": {
+          "mean": -0.022,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_auc": {
+          "mean": 0.069,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_abs_auc": {
+          "mean": 0.683,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_human_mean_z": {
+          "mean": 0.007,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_bot_mean_z": {
+          "mean": -0.022,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_auc": {
+          "mean": 0.283,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_abs_auc": {
+          "mean": 0.179,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_human_mean_z": {
+          "mean": 0.03,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_bot_mean_z": {
+          "mean": -0.007,
+          "sd": 0.0,
+          "n": 1
+        },
+        "humans": 14,
+        "bots": 30
+      },
+      "1": {
+        "full_auc": {
+          "mean": 0.04,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_abs_auc": {
+          "mean": 0.829,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_human_mean_z": {
+          "mean": 0.006,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_bot_mean_z": {
+          "mean": -0.025,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_auc": {
+          "mean": 0.036,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_abs_auc": {
+          "mean": 0.867,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_human_mean_z": {
+          "mean": 0.003,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_bot_mean_z": {
+          "mean": -0.023,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_auc": {
+          "mean": 0.233,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_abs_auc": {
+          "mean": 0.56,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_human_mean_z": {
+          "mean": 0.014,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_bot_mean_z": {
+          "mean": -0.025,
+          "sd": 0.0,
+          "n": 1
+        },
+        "humans": 15,
+        "bots": 30
+      },
+      "2": {
+        "full_auc": {
+          "mean": 0.038,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_abs_auc": {
+          "mean": 0.904,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_human_mean_z": {
+          "mean": -0.0,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_bot_mean_z": {
+          "mean": -0.027,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_auc": {
+          "mean": 0.047,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_abs_auc": {
+          "mean": 0.951,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_human_mean_z": {
+          "mean": -0.003,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_bot_mean_z": {
+          "mean": -0.024,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_auc": {
+          "mean": 0.173,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_abs_auc": {
+          "mean": 0.598,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_human_mean_z": {
+          "mean": 0.012,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_bot_mean_z": {
+          "mean": -0.028,
+          "sd": 0.0,
+          "n": 1
+        },
+        "humans": 15,
+        "bots": 30
+      },
+      "5": {
+        "full_auc": {
+          "mean": 0.197,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_abs_auc": {
+          "mean": 0.863,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_human_mean_z": {
+          "mean": -0.005,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_bot_mean_z": {
+          "mean": -0.021,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_auc": {
+          "mean": 0.089,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_abs_auc": {
+          "mean": 0.911,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_human_mean_z": {
+          "mean": -0.006,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_bot_mean_z": {
+          "mean": -0.023,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_auc": {
+          "mean": 0.309,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_abs_auc": {
+          "mean": 0.78,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_human_mean_z": {
+          "mean": 0.002,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_bot_mean_z": {
+          "mean": -0.008,
+          "sd": 0.0,
+          "n": 1
+        },
+        "humans": 14,
+        "bots": 25
+      }
+    }
+  },
+  "B": {
+    "seeds": [
+      0
+    ],
+    "spec": {
+      "delbot_reference": true,
+      "strokes": false
+    },
+    "delbot": {
+      "0.5": {
+        "full_auc": {
+          "mean": 0.556,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_abs_auc": {
+          "mean": 0.447,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_human_mean_z": {
+          "mean": -0.002,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_per_generator": {
+          "gan": {
+            "auc": {
+              "mean": 0.608,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": 0.001,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "naturalmousemotion": {
+            "auc": {
+              "mean": 0.524,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": -0.002,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "pyhm": {
+            "auc": {
+              "mean": 0.793,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": 0.013,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "pynput": {
+            "auc": {
+              "mean": 0.442,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": -0.005,
+              "sd": 0.0,
+              "n": 1
+            }
+          }
+        },
+        "xy_auc": {
+          "mean": 0.532,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_abs_auc": {
+          "mean": 0.497,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_human_mean_z": {
+          "mean": -0.002,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_per_generator": {
+          "gan": {
+            "auc": {
+              "mean": 0.613,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": 0.0,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "naturalmousemotion": {
+            "auc": {
+              "mean": 0.435,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": -0.007,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "pyhm": {
+            "auc": {
+              "mean": 0.856,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": 0.016,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "pynput": {
+            "auc": {
+              "mean": 0.39,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": -0.008,
+              "sd": 0.0,
+              "n": 1
+            }
+          }
+        },
+        "dt_auc": {
+          "mean": 0.654,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_abs_auc": {
+          "mean": 0.338,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_human_mean_z": {
+          "mean": -0.0,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_per_generator": {
+          "gan": {
+            "auc": {
+              "mean": 0.704,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": 0.006,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "naturalmousemotion": {
+            "auc": {
+              "mean": 0.765,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": 0.058,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "pyhm": {
+            "auc": {
+              "mean": 0.143,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": -0.042,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "pynput": {
+            "auc": {
+              "mean": 0.558,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": 0.027,
+              "sd": 0.0,
+              "n": 1
+            }
+          }
+        },
+        "humans": 468,
+        "bots": 1323
+      },
+      "1": {
+        "full_auc": {
+          "mean": 0.558,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_abs_auc": {
+          "mean": 0.576,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_human_mean_z": {
+          "mean": -0.005,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_per_generator": {
+          "naturalmousemotion": {
+            "auc": {
+              "mean": 0.666,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": 0.007,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "pyhm": {
+            "auc": {
+              "mean": 0.871,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": 0.015,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "pynput": {
+            "auc": {
+              "mean": 0.432,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": -0.005,
+              "sd": 0.0,
+              "n": 1
+            }
+          }
+        },
+        "xy_auc": {
+          "mean": 0.467,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_abs_auc": {
+          "mean": 0.562,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_human_mean_z": {
+          "mean": -0.004,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_per_generator": {
+          "naturalmousemotion": {
+            "auc": {
+              "mean": 0.533,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": -0.004,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "pyhm": {
+            "auc": {
+              "mean": 0.923,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": 0.019,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "pynput": {
+            "auc": {
+              "mean": 0.353,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": -0.011,
+              "sd": 0.0,
+              "n": 1
+            }
+          }
+        },
+        "dt_auc": {
+          "mean": 0.623,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_abs_auc": {
+          "mean": 0.584,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_human_mean_z": {
+          "mean": -0.007,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_per_generator": {
+          "naturalmousemotion": {
+            "auc": {
+              "mean": 0.825,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": 0.111,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "pyhm": {
+            "auc": {
+              "mean": 0.077,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": -0.048,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "pynput": {
+            "auc": {
+              "mean": 0.548,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": 0.064,
+              "sd": 0.0,
+              "n": 1
+            }
+          }
+        },
+        "humans": 405,
+        "bots": 587
+      },
+      "2": {
+        "full_auc": {
+          "mean": 0.591,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_abs_auc": {
+          "mean": 0.632,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_human_mean_z": {
+          "mean": -0.01,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_per_generator": {
+          "naturalmousemotion": {
+            "auc": {
+              "mean": 0.79,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": 0.013,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "pyhm": {
+            "auc": {
+              "mean": 0.902,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": 0.018,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "pynput": {
+            "auc": {
+              "mean": 0.377,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": -0.014,
+              "sd": 0.0,
+              "n": 1
+            }
+          }
+        },
+        "xy_auc": {
+          "mean": 0.525,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_abs_auc": {
+          "mean": 0.509,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_human_mean_z": {
+          "mean": -0.009,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_per_generator": {
+          "naturalmousemotion": {
+            "auc": {
+              "mean": 0.704,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": -0.003,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "pyhm": {
+            "auc": {
+              "mean": 0.922,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": 0.023,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "pynput": {
+            "auc": {
+              "mean": 0.328,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": -0.017,
+              "sd": 0.0,
+              "n": 1
+            }
+          }
+        },
+        "dt_auc": {
+          "mean": 0.694,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_abs_auc": {
+          "mean": 0.59,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_human_mean_z": {
+          "mean": -0.008,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_per_generator": {
+          "naturalmousemotion": {
+            "auc": {
+              "mean": 0.868,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": 0.141,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "pyhm": {
+            "auc": {
+              "mean": 0.01,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": -0.053,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "pynput": {
+            "auc": {
+              "mean": 0.541,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": 0.033,
+              "sd": 0.0,
+              "n": 1
+            }
+          }
+        },
+        "humans": 196,
+        "bots": 471
+      },
+      "5": {
+        "full_auc": {
+          "mean": 0.598,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_abs_auc": {
+          "mean": 0.474,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_human_mean_z": {
+          "mean": -0.011,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_per_generator": {
+          "naturalmousemotion": {
+            "auc": {
+              "mean": 0.782,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": 0.013,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "pynput": {
+            "auc": {
+              "mean": 0.264,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": -0.026,
+              "sd": 0.0,
+              "n": 1
+            }
+          }
+        },
+        "xy_auc": {
+          "mean": 0.577,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_abs_auc": {
+          "mean": 0.299,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_human_mean_z": {
+          "mean": -0.011,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_per_generator": {
+          "naturalmousemotion": {
+            "auc": {
+              "mean": 0.748,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": -0.003,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "pynput": {
+            "auc": {
+              "mean": 0.267,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": -0.026,
+              "sd": 0.0,
+              "n": 1
+            }
+          }
+        },
+        "dt_auc": {
+          "mean": 0.68,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_abs_auc": {
+          "mean": 0.72,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_human_mean_z": {
+          "mean": -0.001,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_per_generator": {
+          "naturalmousemotion": {
+            "auc": {
+              "mean": 0.849,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": 0.135,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "pynput": {
+            "auc": {
+              "mean": 0.373,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": -0.004,
+              "sd": 0.0,
+              "n": 1
+            }
+          }
+        },
+        "humans": 26,
+        "bots": 338
+      }
+    },
+    "phase1_test": {
+      "0.5": {
+        "full_auc": {
+          "mean": 0.069,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_abs_auc": {
+          "mean": 0.931,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_human_mean_z": {
+          "mean": -0.006,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_bot_mean_z": {
+          "mean": -0.025,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_auc": {
+          "mean": 0.093,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_abs_auc": {
+          "mean": 0.893,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_human_mean_z": {
+          "mean": -0.003,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_bot_mean_z": {
+          "mean": -0.022,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_auc": {
+          "mean": 0.357,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_abs_auc": {
+          "mean": 0.633,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_human_mean_z": {
+          "mean": -0.028,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_bot_mean_z": {
+          "mean": -0.038,
+          "sd": 0.0,
+          "n": 1
+        },
+        "humans": 14,
+        "bots": 30
+      },
+      "1": {
+        "full_auc": {
+          "mean": 0.042,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_abs_auc": {
+          "mean": 0.927,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_human_mean_z": {
+          "mean": -0.005,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_bot_mean_z": {
+          "mean": -0.025,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_auc": {
+          "mean": 0.051,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_abs_auc": {
+          "mean": 0.949,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_human_mean_z": {
+          "mean": -0.004,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_bot_mean_z": {
+          "mean": -0.022,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_auc": {
+          "mean": 0.273,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_abs_auc": {
+          "mean": 0.66,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_human_mean_z": {
+          "mean": -0.02,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_bot_mean_z": {
+          "mean": -0.042,
+          "sd": 0.0,
+          "n": 1
+        },
+        "humans": 15,
+        "bots": 30
+      },
+      "2": {
+        "full_auc": {
+          "mean": 0.067,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_abs_auc": {
+          "mean": 0.933,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_human_mean_z": {
+          "mean": -0.007,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_bot_mean_z": {
+          "mean": -0.026,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_auc": {
+          "mean": 0.064,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_abs_auc": {
+          "mean": 0.936,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_human_mean_z": {
+          "mean": -0.007,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_bot_mean_z": {
+          "mean": -0.022,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_auc": {
+          "mean": 0.209,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_abs_auc": {
+          "mean": 0.658,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_human_mean_z": {
+          "mean": -0.007,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_bot_mean_z": {
+          "mean": -0.041,
+          "sd": 0.0,
+          "n": 1
+        },
+        "humans": 15,
+        "bots": 30
+      },
+      "5": {
+        "full_auc": {
+          "mean": 0.189,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_abs_auc": {
+          "mean": 0.9,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_human_mean_z": {
+          "mean": -0.008,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_bot_mean_z": {
+          "mean": -0.02,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_auc": {
+          "mean": 0.097,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_abs_auc": {
+          "mean": 0.903,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_human_mean_z": {
+          "mean": -0.008,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_bot_mean_z": {
+          "mean": -0.022,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_auc": {
+          "mean": 0.26,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_abs_auc": {
+          "mean": 0.751,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_human_mean_z": {
+          "mean": -0.004,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_bot_mean_z": {
+          "mean": -0.02,
+          "sd": 0.0,
+          "n": 1
+        },
+        "humans": 14,
+        "bots": 25
+      }
+    }
+  },
+  "C": {
+    "seeds": [
+      0
+    ],
+    "spec": {
+      "delbot_reference": false,
+      "strokes": true
+    },
+    "delbot": {
+      "0.5": {
+        "full_auc": {
+          "mean": 0.498,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_abs_auc": {
+          "mean": 0.553,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_human_mean_z": {
+          "mean": 0.029,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_per_generator": {
+          "gan": {
+            "auc": {
+              "mean": 0.645,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": 0.03,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "naturalmousemotion": {
+            "auc": {
+              "mean": 0.362,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": 0.003,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "pyhm": {
+            "auc": {
+              "mean": 0.641,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": 0.022,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "pynput": {
+            "auc": {
+              "mean": 0.279,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": -0.005,
+              "sd": 0.0,
+              "n": 1
+            }
+          }
+        },
+        "xy_auc": {
+          "mean": 0.482,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_abs_auc": {
+          "mean": 0.573,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_human_mean_z": {
+          "mean": 0.006,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_per_generator": {
+          "gan": {
+            "auc": {
+              "mean": 0.624,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": 0.012,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "naturalmousemotion": {
+            "auc": {
+              "mean": 0.274,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": -0.011,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "pyhm": {
+            "auc": {
+              "mean": 0.735,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": 0.021,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "pynput": {
+            "auc": {
+              "mean": 0.304,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": -0.008,
+              "sd": 0.0,
+              "n": 1
+            }
+          }
+        },
+        "dt_auc": {
+          "mean": 0.563,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_abs_auc": {
+          "mean": 0.58,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_human_mean_z": {
+          "mean": 0.211,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_per_generator": {
+          "gan": {
+            "auc": {
+              "mean": 0.681,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": 0.201,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "naturalmousemotion": {
+            "auc": {
+              "mean": 0.606,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": 0.126,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "pyhm": {
+            "auc": {
+              "mean": 0.255,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": 0.017,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "pynput": {
+            "auc": {
+              "mean": 0.353,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": 0.029,
+              "sd": 0.0,
+              "n": 1
+            }
+          }
+        },
+        "humans": 468,
+        "bots": 1323
+      },
+      "1": {
+        "full_auc": {
+          "mean": 0.375,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_abs_auc": {
+          "mean": 0.465,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_human_mean_z": {
+          "mean": 0.024,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_per_generator": {
+          "naturalmousemotion": {
+            "auc": {
+              "mean": 0.466,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": 0.008,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "pyhm": {
+            "auc": {
+              "mean": 0.693,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": 0.025,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "pynput": {
+            "auc": {
+              "mean": 0.26,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": -0.01,
+              "sd": 0.0,
+              "n": 1
+            }
+          }
+        },
+        "xy_auc": {
+          "mean": 0.356,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_abs_auc": {
+          "mean": 0.505,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_human_mean_z": {
+          "mean": 0.005,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_per_generator": {
+          "naturalmousemotion": {
+            "auc": {
+              "mean": 0.374,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": -0.007,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "pyhm": {
+            "auc": {
+              "mean": 0.821,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": 0.027,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "pynput": {
+            "auc": {
+              "mean": 0.277,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": -0.011,
+              "sd": 0.0,
+              "n": 1
+            }
+          }
+        },
+        "dt_auc": {
+          "mean": 0.431,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_abs_auc": {
+          "mean": 0.472,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_human_mean_z": {
+          "mean": 0.17,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_per_generator": {
+          "naturalmousemotion": {
+            "auc": {
+              "mean": 0.61,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": 0.122,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "pyhm": {
+            "auc": {
+              "mean": 0.159,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": -0.018,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "pynput": {
+            "auc": {
+              "mean": 0.333,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": 0.011,
+              "sd": 0.0,
+              "n": 1
+            }
+          }
+        },
+        "humans": 405,
+        "bots": 587
+      },
+      "2": {
+        "full_auc": {
+          "mean": 0.461,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_abs_auc": {
+          "mean": 0.499,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_human_mean_z": {
+          "mean": 0.008,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_per_generator": {
+          "naturalmousemotion": {
+            "auc": {
+              "mean": 0.63,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": 0.015,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "pyhm": {
+            "auc": {
+              "mean": 0.717,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": 0.022,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "pynput": {
+            "auc": {
+              "mean": 0.28,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": -0.016,
+              "sd": 0.0,
+              "n": 1
+            }
+          }
+        },
+        "xy_auc": {
+          "mean": 0.438,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_abs_auc": {
+          "mean": 0.45,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_human_mean_z": {
+          "mean": -0.002,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_per_generator": {
+          "naturalmousemotion": {
+            "auc": {
+              "mean": 0.565,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": -0.004,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "pyhm": {
+            "auc": {
+              "mean": 0.87,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": 0.025,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "pynput": {
+            "auc": {
+              "mean": 0.293,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": -0.016,
+              "sd": 0.0,
+              "n": 1
+            }
+          }
+        },
+        "dt_auc": {
+          "mean": 0.546,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_abs_auc": {
+          "mean": 0.508,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_human_mean_z": {
+          "mean": 0.097,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_per_generator": {
+          "naturalmousemotion": {
+            "auc": {
+              "mean": 0.702,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": 0.145,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "pyhm": {
+            "auc": {
+              "mean": 0.198,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": -0.029,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "pynput": {
+            "auc": {
+              "mean": 0.399,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": 0.003,
+              "sd": 0.0,
+              "n": 1
+            }
+          }
+        },
+        "humans": 196,
+        "bots": 471
+      },
+      "5": {
+        "full_auc": {
+          "mean": 0.532,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_abs_auc": {
+          "mean": 0.459,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_human_mean_z": {
+          "mean": 0.016,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_per_generator": {
+          "naturalmousemotion": {
+            "auc": {
+              "mean": 0.673,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": 0.023,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "pynput": {
+            "auc": {
+              "mean": 0.276,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": -0.024,
+              "sd": 0.0,
+              "n": 1
+            }
+          }
+        },
+        "xy_auc": {
+          "mean": 0.542,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_abs_auc": {
+          "mean": 0.214,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_human_mean_z": {
+          "mean": 0.002,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_per_generator": {
+          "naturalmousemotion": {
+            "auc": {
+              "mean": 0.645,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": -0.002,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "pynput": {
+            "auc": {
+              "mean": 0.355,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": -0.023,
+              "sd": 0.0,
+              "n": 1
+            }
+          }
+        },
+        "dt_auc": {
+          "mean": 0.508,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_abs_auc": {
+          "mean": 0.51,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_human_mean_z": {
+          "mean": 0.116,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_per_generator": {
+          "naturalmousemotion": {
+            "auc": {
+              "mean": 0.68,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": 0.173,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "pynput": {
+            "auc": {
+              "mean": 0.194,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": -0.02,
+              "sd": 0.0,
+              "n": 1
+            }
+          }
+        },
+        "humans": 26,
+        "bots": 338
+      }
+    },
+    "phase1_test": {
+      "0.5": {
+        "full_auc": {
+          "mean": 0.145,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_abs_auc": {
+          "mean": 0.576,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_human_mean_z": {
+          "mean": 0.003,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_bot_mean_z": {
+          "mean": -0.015,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_auc": {
+          "mean": 0.14,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_abs_auc": {
+          "mean": 0.688,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_human_mean_z": {
+          "mean": 0.0,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_bot_mean_z": {
+          "mean": -0.016,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_auc": {
+          "mean": 0.264,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_abs_auc": {
+          "mean": 0.445,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_human_mean_z": {
+          "mean": 0.033,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_bot_mean_z": {
+          "mean": 0.011,
+          "sd": 0.0,
+          "n": 1
+        },
+        "humans": 14,
+        "bots": 30
+      },
+      "1": {
+        "full_auc": {
+          "mean": 0.116,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_abs_auc": {
+          "mean": 0.747,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_human_mean_z": {
+          "mean": 0.001,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_bot_mean_z": {
+          "mean": -0.019,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_auc": {
+          "mean": 0.124,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_abs_auc": {
+          "mean": 0.769,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_human_mean_z": {
+          "mean": -0.001,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_bot_mean_z": {
+          "mean": -0.017,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_auc": {
+          "mean": 0.189,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_abs_auc": {
+          "mean": 0.622,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_human_mean_z": {
+          "mean": 0.015,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_bot_mean_z": {
+          "mean": -0.018,
+          "sd": 0.0,
+          "n": 1
+        },
+        "humans": 15,
+        "bots": 30
+      },
+      "2": {
+        "full_auc": {
+          "mean": 0.176,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_abs_auc": {
+          "mean": 0.771,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_human_mean_z": {
+          "mean": -0.004,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_bot_mean_z": {
+          "mean": -0.02,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_auc": {
+          "mean": 0.162,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_abs_auc": {
+          "mean": 0.836,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_human_mean_z": {
+          "mean": -0.005,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_bot_mean_z": {
+          "mean": -0.019,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_auc": {
+          "mean": 0.302,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_abs_auc": {
+          "mean": 0.629,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_human_mean_z": {
+          "mean": 0.004,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_bot_mean_z": {
+          "mean": -0.022,
+          "sd": 0.0,
+          "n": 1
+        },
+        "humans": 15,
+        "bots": 30
+      },
+      "5": {
+        "full_auc": {
+          "mean": 0.354,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_abs_auc": {
+          "mean": 0.811,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_human_mean_z": {
+          "mean": -0.007,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_bot_mean_z": {
+          "mean": -0.012,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_auc": {
+          "mean": 0.269,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_abs_auc": {
+          "mean": 0.731,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_human_mean_z": {
+          "mean": -0.007,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_bot_mean_z": {
+          "mean": -0.019,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_auc": {
+          "mean": 0.363,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_abs_auc": {
+          "mean": 0.803,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_human_mean_z": {
+          "mean": -0.001,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_bot_mean_z": {
+          "mean": -0.0,
+          "sd": 0.0,
+          "n": 1
+        },
+        "humans": 14,
+        "bots": 25
+      }
+    }
+  },
+  "D": {
+    "seeds": [
+      0
+    ],
+    "spec": {
+      "delbot_reference": true,
+      "strokes": true
+    },
+    "delbot": {
+      "0.5": {
+        "full_auc": {
+          "mean": 0.558,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_abs_auc": {
+          "mean": 0.46,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_human_mean_z": {
+          "mean": 0.001,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_per_generator": {
+          "gan": {
+            "auc": {
+              "mean": 0.601,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": 0.003,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "naturalmousemotion": {
+            "auc": {
+              "mean": 0.509,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": -0.001,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "pyhm": {
+            "auc": {
+              "mean": 0.784,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": 0.017,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "pynput": {
+            "auc": {
+              "mean": 0.472,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": -0.002,
+              "sd": 0.0,
+              "n": 1
+            }
+          }
+        },
+        "xy_auc": {
+          "mean": 0.555,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_abs_auc": {
+          "mean": 0.497,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_human_mean_z": {
+          "mean": 0.001,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_per_generator": {
+          "gan": {
+            "auc": {
+              "mean": 0.614,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": 0.004,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "naturalmousemotion": {
+            "auc": {
+              "mean": 0.455,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": -0.004,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "pyhm": {
+            "auc": {
+              "mean": 0.842,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": 0.021,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "pynput": {
+            "auc": {
+              "mean": 0.463,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": -0.002,
+              "sd": 0.0,
+              "n": 1
+            }
+          }
+        },
+        "dt_auc": {
+          "mean": 0.574,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_abs_auc": {
+          "mean": 0.337,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_human_mean_z": {
+          "mean": 0.006,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_per_generator": {
+          "gan": {
+            "auc": {
+              "mean": 0.602,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": -0.006,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "naturalmousemotion": {
+            "auc": {
+              "mean": 0.691,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": 0.026,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "pyhm": {
+            "auc": {
+              "mean": 0.056,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": -0.036,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "pynput": {
+            "auc": {
+              "mean": 0.522,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": 0.002,
+              "sd": 0.0,
+              "n": 1
+            }
+          }
+        },
+        "humans": 468,
+        "bots": 1323
+      },
+      "1": {
+        "full_auc": {
+          "mean": 0.563,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_abs_auc": {
+          "mean": 0.523,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_human_mean_z": {
+          "mean": -0.001,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_per_generator": {
+          "naturalmousemotion": {
+            "auc": {
+              "mean": 0.614,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": 0.005,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "pyhm": {
+            "auc": {
+              "mean": 0.832,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": 0.017,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "pynput": {
+            "auc": {
+              "mean": 0.487,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": -0.002,
+              "sd": 0.0,
+              "n": 1
+            }
+          }
+        },
+        "xy_auc": {
+          "mean": 0.518,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_abs_auc": {
+          "mean": 0.492,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_human_mean_z": {
+          "mean": -0.002,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_per_generator": {
+          "naturalmousemotion": {
+            "auc": {
+              "mean": 0.515,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": -0.003,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "pyhm": {
+            "auc": {
+              "mean": 0.901,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": 0.022,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "pynput": {
+            "auc": {
+              "mean": 0.465,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": -0.004,
+              "sd": 0.0,
+              "n": 1
+            }
+          }
+        },
+        "dt_auc": {
+          "mean": 0.564,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_abs_auc": {
+          "mean": 0.601,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_human_mean_z": {
+          "mean": 0.005,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_per_generator": {
+          "naturalmousemotion": {
+            "auc": {
+              "mean": 0.738,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": 0.063,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "pyhm": {
+            "auc": {
+              "mean": 0.007,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": -0.042,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "pynput": {
+            "auc": {
+              "mean": 0.511,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": 0.013,
+              "sd": 0.0,
+              "n": 1
+            }
+          }
+        },
+        "humans": 405,
+        "bots": 587
+      },
+      "2": {
+        "full_auc": {
+          "mean": 0.623,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_abs_auc": {
+          "mean": 0.565,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_human_mean_z": {
+          "mean": -0.006,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_per_generator": {
+          "naturalmousemotion": {
+            "auc": {
+              "mean": 0.735,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": 0.011,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "pyhm": {
+            "auc": {
+              "mean": 0.868,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": 0.016,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "pynput": {
+            "auc": {
+              "mean": 0.5,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": -0.006,
+              "sd": 0.0,
+              "n": 1
+            }
+          }
+        },
+        "xy_auc": {
+          "mean": 0.585,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_abs_auc": {
+          "mean": 0.435,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_human_mean_z": {
+          "mean": -0.007,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_per_generator": {
+          "naturalmousemotion": {
+            "auc": {
+              "mean": 0.651,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": -0.003,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "pyhm": {
+            "auc": {
+              "mean": 0.919,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": 0.021,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "pynput": {
+            "auc": {
+              "mean": 0.506,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": -0.008,
+              "sd": 0.0,
+              "n": 1
+            }
+          }
+        },
+        "dt_auc": {
+          "mean": 0.631,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_abs_auc": {
+          "mean": 0.665,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_human_mean_z": {
+          "mean": 0.007,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_per_generator": {
+          "naturalmousemotion": {
+            "auc": {
+              "mean": 0.8,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": 0.093,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "pyhm": {
+            "auc": {
+              "mean": 0.002,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": -0.043,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "pynput": {
+            "auc": {
+              "mean": 0.481,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": 0.019,
+              "sd": 0.0,
+              "n": 1
+            }
+          }
+        },
+        "humans": 196,
+        "bots": 471
+      },
+      "5": {
+        "full_auc": {
+          "mean": 0.642,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_abs_auc": {
+          "mean": 0.316,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_human_mean_z": {
+          "mean": -0.008,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_per_generator": {
+          "naturalmousemotion": {
+            "auc": {
+              "mean": 0.733,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": 0.012,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "pynput": {
+            "auc": {
+              "mean": 0.478,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": -0.016,
+              "sd": 0.0,
+              "n": 1
+            }
+          }
+        },
+        "xy_auc": {
+          "mean": 0.63,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_abs_auc": {
+          "mean": 0.208,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_human_mean_z": {
+          "mean": -0.009,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_per_generator": {
+          "naturalmousemotion": {
+            "auc": {
+              "mean": 0.699,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": -0.003,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "pynput": {
+            "auc": {
+              "mean": 0.505,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": -0.016,
+              "sd": 0.0,
+              "n": 1
+            }
+          }
+        },
+        "dt_auc": {
+          "mean": 0.694,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_abs_auc": {
+          "mean": 0.653,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_human_mean_z": {
+          "mean": 0.002,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_per_generator": {
+          "naturalmousemotion": {
+            "auc": {
+              "mean": 0.833,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": 0.097,
+              "sd": 0.0,
+              "n": 1
+            }
+          },
+          "pynput": {
+            "auc": {
+              "mean": 0.443,
+              "sd": 0.0,
+              "n": 1
+            },
+            "bot_mean_z": {
+              "mean": 0.002,
+              "sd": 0.0,
+              "n": 1
+            }
+          }
+        },
+        "humans": 26,
+        "bots": 338
+      }
+    },
+    "phase1_test": {
+      "0.5": {
+        "full_auc": {
+          "mean": 0.067,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_abs_auc": {
+          "mean": 0.898,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_human_mean_z": {
+          "mean": -0.002,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_bot_mean_z": {
+          "mean": -0.025,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_auc": {
+          "mean": 0.071,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_abs_auc": {
+          "mean": 0.893,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_human_mean_z": {
+          "mean": 0.0,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_bot_mean_z": {
+          "mean": -0.021,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_auc": {
+          "mean": 0.167,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_abs_auc": {
+          "mean": 0.762,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_human_mean_z": {
+          "mean": -0.019,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_bot_mean_z": {
+          "mean": -0.034,
+          "sd": 0.0,
+          "n": 1
+        },
+        "humans": 14,
+        "bots": 30
+      },
+      "1": {
+        "full_auc": {
+          "mean": 0.033,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_abs_auc": {
+          "mean": 0.933,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_human_mean_z": {
+          "mean": -0.003,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_bot_mean_z": {
+          "mean": -0.024,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_auc": {
+          "mean": 0.047,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_abs_auc": {
+          "mean": 0.949,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_human_mean_z": {
+          "mean": -0.002,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_bot_mean_z": {
+          "mean": -0.02,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_auc": {
+          "mean": 0.073,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_abs_auc": {
+          "mean": 0.858,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_human_mean_z": {
+          "mean": -0.011,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_bot_mean_z": {
+          "mean": -0.039,
+          "sd": 0.0,
+          "n": 1
+        },
+        "humans": 15,
+        "bots": 30
+      },
+      "2": {
+        "full_auc": {
+          "mean": 0.082,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_abs_auc": {
+          "mean": 0.918,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_human_mean_z": {
+          "mean": -0.006,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_bot_mean_z": {
+          "mean": -0.023,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_auc": {
+          "mean": 0.109,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_abs_auc": {
+          "mean": 0.891,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_human_mean_z": {
+          "mean": -0.006,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_bot_mean_z": {
+          "mean": -0.019,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_auc": {
+          "mean": 0.113,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_abs_auc": {
+          "mean": 0.687,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_human_mean_z": {
+          "mean": -0.004,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_bot_mean_z": {
+          "mean": -0.037,
+          "sd": 0.0,
+          "n": 1
+        },
+        "humans": 15,
+        "bots": 30
+      },
+      "5": {
+        "full_auc": {
+          "mean": 0.303,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_abs_auc": {
+          "mean": 0.857,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_human_mean_z": {
+          "mean": -0.008,
+          "sd": 0.0,
+          "n": 1
+        },
+        "full_bot_mean_z": {
+          "mean": -0.015,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_auc": {
+          "mean": 0.186,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_abs_auc": {
+          "mean": 0.814,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_human_mean_z": {
+          "mean": -0.008,
+          "sd": 0.0,
+          "n": 1
+        },
+        "xy_bot_mean_z": {
+          "mean": -0.018,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_auc": {
+          "mean": 0.329,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_abs_auc": {
+          "mean": 0.926,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_human_mean_z": {
+          "mean": -0.003,
+          "sd": 0.0,
+          "n": 1
+        },
+        "dt_bot_mean_z": {
+          "mean": -0.001,
+          "sd": 0.0,
+          "n": 1
+        },
+        "humans": 14,
+        "bots": 25
+      }
+    }
+  }
+}

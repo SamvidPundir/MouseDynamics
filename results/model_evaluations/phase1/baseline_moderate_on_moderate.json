@@ -1,0 +1,183 @@
+{
+  "metrics": {
+    "accuracy": 1.0,
+    "balanced_accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "roc_auc": 1.0,
+    "pr_auc": 1.0,
+    "confusion_matrix_labels": [
+      "human",
+      "bot"
+    ],
+    "confusion_matrix": [
+      [
+        15,
+        0
+      ],
+      [
+        0,
+        15
+      ]
+    ],
+    "bot_label": "moderate_bot",
+    "evaluated_sessions": 30,
+    "evaluated_humans": 15,
+    "evaluated_bots": 15,
+    "skipped_sessions": 0
+  },
+  "predictions": {
+    "g2gh9qmk9krld14h5uojlg7g10": {
+      "true_label": "human",
+      "p_bot": 0.02764984965324402,
+      "predicted_label": "human"
+    },
+    "kaodsjbnqm7umgfvao63d3rihb": {
+      "true_label": "human",
+      "p_bot": 0.011522836051881313,
+      "predicted_label": "human"
+    },
+    "1aqgqrcuurlmvvbbpirvsh7e53": {
+      "true_label": "human",
+      "p_bot": 0.005305750761181116,
+      "predicted_label": "human"
+    },
+    "igbeqcjnbst8afmoi4sg6tn669": {
+      "true_label": "human",
+      "p_bot": 0.005309452302753925,
+      "predicted_label": "human"
+    },
+    "vopb1c4o3o2dpsov8jinbbou5h": {
+      "true_label": "human",
+      "p_bot": 0.005216157995164394,
+      "predicted_label": "human"
+    },
+    "mlrcehe439iiene6e485tni66i": {
+      "true_label": "human",
+      "p_bot": 0.004954734817147255,
+      "predicted_label": "human"
+    },
+    "ss0e28413uif2hd88q186t7tj8": {
+      "true_label": "human",
+      "p_bot": 0.013313963077962399,
+      "predicted_label": "human"
+    },
+    "i49goovgc8d214dbipv8o6504l": {
+      "true_label": "human",
+      "p_bot": 0.0037105518858879805,
+      "predicted_label": "human"
+    },
+    "8ikvavmgf5jc51c5goirm6gd5i": {
+      "true_label": "human",
+      "p_bot": 0.004895437508821487,
+      "predicted_label": "human"
+    },
+    "euj4q1fvb0h7sgca0ngnkb88gs": {
+      "true_label": "human",
+      "p_bot": 0.005295441020280123,
+      "predicted_label": "human"
+    },
+    "0oa2dua3mli7mrr32c0gd4o0i2": {
+      "true_label": "human",
+      "p_bot": 0.0059288302436470985,
+      "predicted_label": "human"
+    },
+    "nkoa2dl20gbqn2vrse8rol2vr6": {
+      "true_label": "human",
+      "p_bot": 0.005710954312235117,
+      "predicted_label": "human"
+    },
+    "7jbhkuigmbeo5m7ei6h4eefrmk": {
+      "true_label": "human",
+      "p_bot": 0.005890996661037207,
+      "predicted_label": "human"
+    },
+    "ognvhdn35j9b11cnclf6ej5gsj": {
+      "true_label": "human",
+      "p_bot": 0.004842884372919798,
+      "predicted_label": "human"
+    },
+    "dpo8vpnhg6ca53pj9di78t9513": {
+      "true_label": "human",
+      "p_bot": 0.016537098214030266,
+      "predicted_label": "human"
+    },
+    "jfmilo33fin84baeh3k6bcnh3v": {
+      "true_label": "bot",
+      "p_bot": 0.9359654188156128,
+      "predicted_label": "bot"
+    },
+    "6gftqgk6qqkipsecbrvk0mtr5h": {
+      "true_label": "bot",
+      "p_bot": 0.9957596659660339,
+      "predicted_label": "bot"
+    },
+    "84q2klr0foifmc69684fjvafqa": {
+      "true_label": "bot",
+      "p_bot": 0.9933841228485107,
+      "predicted_label": "bot"
+    },
+    "scep2a1a2l1tjoc5dqlche5mqq": {
+      "true_label": "bot",
+      "p_bot": 0.9954856038093567,
+      "predicted_label": "bot"
+    },
+    "qg5jilensjo45f7koo4cvrouqn": {
+      "true_label": "bot",
+      "p_bot": 0.9932677149772644,
+      "predicted_label": "bot"
+    },
+    "kd4h7t2e50hpl0uv1pdbcsoe4n": {
+      "true_label": "bot",
+      "p_bot": 0.9961128830909729,
+      "predicted_label": "bot"
+    },
+    "sjr20ddno9sftolk2ofmqoskmf": {
+      "true_label": "bot",
+      "p_bot": 0.9914872646331787,
+      "predicted_label": "bot"
+    },
+    "5hv5h86d5hnph965gtsjskmtu0": {
+      "true_label": "bot",
+      "p_bot": 0.9967608451843262,
+      "predicted_label": "bot"
+    },
+    "2s8fa1s8oe1rqsf0ddm7m9q7da": {
+      "true_label": "bot",
+      "p_bot": 0.9518493413925171,
+      "predicted_label": "bot"
+    },
+    "qb9nte3m02m5iennt4e7mg7caf": {
+      "true_label": "bot",
+      "p_bot": 0.9384645223617554,
+      "predicted_label": "bot"
+    },
+    "0ht0u328t4mkgi01sp7mm07e01": {
+      "true_label": "bot",
+      "p_bot": 0.9690032005310059,
+      "predicted_label": "bot"
+    },
+    "r4qbc8d0f23m1oi2jeplnl7k3q": {
+      "true_label": "bot",
+      "p_bot": 0.9956380724906921,
+      "predicted_label": "bot"
+    },
+    "dne20ji4gjh7i5k19nueps0biu": {
+      "true_label": "bot",
+      "p_bot": 0.93109530210495,
+      "predicted_label": "bot"
+    },
+    "u89p7qigo3rvvgm0vgs06hk8sc": {
+      "true_label": "bot",
+      "p_bot": 0.9960764646530151,
+      "predicted_label": "bot"
+    },
+    "0sejj3er3n0v1sfjv2jbnhaav4": {
+      "true_label": "bot",
+      "p_bot": 0.9747393727302551,
+      "predicted_label": "bot"
+    }
+  },
+  "skipped": {}
+}

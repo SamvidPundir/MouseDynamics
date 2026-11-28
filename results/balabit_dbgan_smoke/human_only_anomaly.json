@@ -1,0 +1,68 @@
+{
+  "detector": "IsolationForest on per-session engineered-feature summaries",
+  "positive_score": "higher means more anomalous than Balabit training humans",
+  "balabit_split": {
+    "training_sessions": 51,
+    "calibration_sessions": 14,
+    "calibration_accounts": [
+      "user21",
+      "user29"
+    ],
+    "calibration_threshold_95th_percentile": 0.5471752299321839,
+    "test_sessions": 1611,
+    "challenge_labels_used": false
+  },
+  "dbgan_semantics": "synthetic proxy-positive only; not validated real-bot recall",
+  "domains": {
+    "balabit_test_human_only": {
+      "sessions": 1611,
+      "flagged": 849,
+      "flag_rate": 0.527001862197393,
+      "mean_anomaly_score": 0.5503544101960214
+    },
+    "balabit_human_vs_dbgan_synthetic_proxy": {
+      "sessions": 2110,
+      "threshold": 0.5471752299321839,
+      "flag_rate": 0.6388625592417062,
+      "balanced_accuracy": 0.7364990689013036,
+      "roc_auc": 0.9996268141497147,
+      "pr_auc": 0.9985338646258126,
+      "confusion_matrix_labels": [
+        "human",
+        "proxy_positive"
+      ],
+      "confusion_matrix": [
+        [
+          762,
+          849
+        ],
+        [
+          0,
+          499
+        ]
+      ]
+    },
+    "web_bot_detection_real_human_vs_bot": {
+      "sessions": 30,
+      "threshold": 0.5471752299321839,
+      "flag_rate": 1.0,
+      "balanced_accuracy": 0.5,
+      "roc_auc": 0.0,
+      "pr_auc": 0.32324186230860213,
+      "confusion_matrix_labels": [
+        "human",
+        "proxy_positive"
+      ],
+      "confusion_matrix": [
+        [
+          0,
+          15
+        ],
+        [
+          0,
+          15
+        ]
+      ]
+    }
+  }
+}

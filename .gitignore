@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv*/
+venv/
+
+# Datasets (download separately, see data/README.md)
+data/*
+!data/README.md
+
+# Training outputs (final models are in checkpoints/)
+runs/
+*.log
+
+# Archives, documents, LaTeX build files
+*.zip
+*.tar.gz
+*.docx
+*.aux
+*.out
+*.synctex.gz
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

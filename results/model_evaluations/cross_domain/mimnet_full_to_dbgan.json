@@ -1,0 +1,3154 @@
+{
+  "model": "MIM-Net",
+  "checkpoint": "runs\\mimnet_moderate_bots\\best_model.pt",
+  "training_sources": {
+    "human_dir": "d:\\Mouse Dataset\\web_bot_detection_dataset\\web_bot_detection_dataset\\runs\\phase1_humans_vs_moderate_bots\\data\\train\\human",
+    "bot_dir": "d:\\Mouse Dataset\\web_bot_detection_dataset\\web_bot_detection_dataset\\runs\\phase1_humans_vs_moderate_bots\\data\\train\\bot",
+    "use_aux": true
+  },
+  "evaluation_domain": "real humans vs DB_GAN synthetic bots",
+  "thresholds": {
+    "fixed": 0.5,
+    "validation_selected": 0.5
+  },
+  "evaluated_sessions": 514,
+  "evaluated_humans": 15,
+  "evaluated_synthetic_bots": 499,
+  "skipped_sessions": {},
+  "metrics": {
+    "at_0_5": {
+      "threshold": 0.5,
+      "accuracy": 1.0,
+      "balanced_accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "roc_auc": 1.0,
+      "pr_auc": 1.0,
+      "confusion_matrix_labels": [
+        "human",
+        "bot"
+      ],
+      "confusion_matrix": [
+        [
+          15,
+          0
+        ],
+        [
+          0,
+          499
+        ]
+      ]
+    },
+    "at_validation_threshold": {
+      "threshold": 0.5,
+      "accuracy": 1.0,
+      "balanced_accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "roc_auc": 1.0,
+      "pr_auc": 1.0,
+      "confusion_matrix_labels": [
+        "human",
+        "bot"
+      ],
+      "confusion_matrix": [
+        [
+          15,
+          0
+        ],
+        [
+          0,
+          499
+        ]
+      ]
+    }
+  },
+  "predictions": [
+    {
+      "session_id": "0oa2dua3mli7mrr32c0gd4o0i2",
+      "domain": "real_human",
+      "true_label": 0,
+      "p_bot": 0.23401439054445786
+    },
+    {
+      "session_id": "1aqgqrcuurlmvvbbpirvsh7e53",
+      "domain": "real_human",
+      "true_label": 0,
+      "p_bot": 0.2336831808400651
+    },
+    {
+      "session_id": "7jbhkuigmbeo5m7ei6h4eefrmk",
+      "domain": "real_human",
+      "true_label": 0,
+      "p_bot": 0.23389209620654583
+    },
+    {
+      "session_id": "8ikvavmgf5jc51c5goirm6gd5i",
+      "domain": "real_human",
+      "true_label": 0,
+      "p_bot": 0.2336187277261804
+    },
+    {
+      "session_id": "dpo8vpnhg6ca53pj9di78t9513",
+      "domain": "real_human",
+      "true_label": 0,
+      "p_bot": 0.23553243093192577
+    },
+    {
+      "session_id": "euj4q1fvb0h7sgca0ngnkb88gs",
+      "domain": "real_human",
+      "true_label": 0,
+      "p_bot": 0.23352785316797403
+    },
+    {
+      "session_id": "g2gh9qmk9krld14h5uojlg7g10",
+      "domain": "real_human",
+      "true_label": 0,
+      "p_bot": 0.24167987289307993
+    },
+    {
+      "session_id": "i49goovgc8d214dbipv8o6504l",
+      "domain": "real_human",
+      "true_label": 0,
+      "p_bot": 0.23444613357921978
+    },
+    {
+      "session_id": "igbeqcjnbst8afmoi4sg6tn669",
+      "domain": "real_human",
+      "true_label": 0,
+      "p_bot": 0.2340413815700091
+    },
+    {
+      "session_id": "kaodsjbnqm7umgfvao63d3rihb",
+      "domain": "real_human",
+      "true_label": 0,
+      "p_bot": 0.23421042168942782
+    },
+    {
+      "session_id": "mlrcehe439iiene6e485tni66i",
+      "domain": "real_human",
+      "true_label": 0,
+      "p_bot": 0.23655769464216733
+    },
+    {
+      "session_id": "nkoa2dl20gbqn2vrse8rol2vr6",
+      "domain": "real_human",
+      "true_label": 0,
+      "p_bot": 0.23415982542615948
+    },
+    {
+      "session_id": "ognvhdn35j9b11cnclf6ej5gsj",
+      "domain": "real_human",
+      "true_label": 0,
+      "p_bot": 0.2337617488577962
+    },
+    {
+      "session_id": "ss0e28413uif2hd88q186t7tj8",
+      "domain": "real_human",
+      "true_label": 0,
+      "p_bot": 0.2340488187828154
+    },
+    {
+      "session_id": "vopb1c4o3o2dpsov8jinbbou5h",
+      "domain": "real_human",
+      "true_label": 0,
+      "p_bot": 0.23388482726735177
+    },
+    {
+      "session_id": "100_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7874380052089691
+    },
+    {
+      "session_id": "101_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7892734408378601
+    },
+    {
+      "session_id": "102_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7671696543693542
+    },
+    {
+      "session_id": "103_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7889096438884735
+    },
+    {
+      "session_id": "104_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7645280361175537
+    },
+    {
+      "session_id": "105_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7631637454032898
+    },
+    {
+      "session_id": "106_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7649038434028625
+    },
+    {
+      "session_id": "107_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7800289988517761
+    },
+    {
+      "session_id": "108_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7647024989128113
+    },
+    {
+      "session_id": "109_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7874435186386108
+    },
+    {
+      "session_id": "10_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.667515218257904
+    },
+    {
+      "session_id": "110_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7781856060028076
+    },
+    {
+      "session_id": "111_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.762664258480072
+    },
+    {
+      "session_id": "112_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6745719313621521
+    },
+    {
+      "session_id": "113_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6789690256118774
+    },
+    {
+      "session_id": "114_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7639897465705872
+    },
+    {
+      "session_id": "115_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6328136324882507
+    },
+    {
+      "session_id": "116_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.674712061882019
+    },
+    {
+      "session_id": "117_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6754958629608154
+    },
+    {
+      "session_id": "118_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7832890152931213
+    },
+    {
+      "session_id": "119_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7800946831703186
+    },
+    {
+      "session_id": "11_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6675552725791931
+    },
+    {
+      "session_id": "120_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6408252120018005
+    },
+    {
+      "session_id": "121_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7850783169269562
+    },
+    {
+      "session_id": "122_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7904605865478516
+    },
+    {
+      "session_id": "123_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6346321702003479
+    },
+    {
+      "session_id": "124_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7612961530685425
+    },
+    {
+      "session_id": "125_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7872640490531921
+    },
+    {
+      "session_id": "126_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6614996194839478
+    },
+    {
+      "session_id": "127_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7609320878982544
+    },
+    {
+      "session_id": "128_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.651917576789856
+    },
+    {
+      "session_id": "129_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7608402371406555
+    },
+    {
+      "session_id": "12_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7927756011486053
+    },
+    {
+      "session_id": "130_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7853933572769165
+    },
+    {
+      "session_id": "131_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6781274676322937
+    },
+    {
+      "session_id": "132_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.761766791343689
+    },
+    {
+      "session_id": "133_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7805156111717224
+    },
+    {
+      "session_id": "134_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.669561505317688
+    },
+    {
+      "session_id": "135_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7882178723812103
+    },
+    {
+      "session_id": "136_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7836149036884308
+    },
+    {
+      "session_id": "137_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6506971716880798
+    },
+    {
+      "session_id": "138_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6614593863487244
+    },
+    {
+      "session_id": "139_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6615151166915894
+    },
+    {
+      "session_id": "13_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7627364993095398
+    },
+    {
+      "session_id": "140_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6735026836395264
+    },
+    {
+      "session_id": "141_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7610795497894287
+    },
+    {
+      "session_id": "142_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6712197065353394
+    },
+    {
+      "session_id": "143_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7701394557952881
+    },
+    {
+      "session_id": "144_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.781000018119812
+    },
+    {
+      "session_id": "145_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6778478622436523
+    },
+    {
+      "session_id": "146_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7801783084869385
+    },
+    {
+      "session_id": "147_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6513057351112366
+    },
+    {
+      "session_id": "148_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.763905942440033
+    },
+    {
+      "session_id": "149_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7893280684947968
+    },
+    {
+      "session_id": "14_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7862444519996643
+    },
+    {
+      "session_id": "150_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7868605256080627
+    },
+    {
+      "session_id": "151_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7833224534988403
+    },
+    {
+      "session_id": "152_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7842762470245361
+    },
+    {
+      "session_id": "153_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6578032970428467
+    },
+    {
+      "session_id": "154_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7859077155590057
+    },
+    {
+      "session_id": "155_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6723592281341553
+    },
+    {
+      "session_id": "156_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7814518809318542
+    },
+    {
+      "session_id": "157_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6694367527961731
+    },
+    {
+      "session_id": "158_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7868320643901825
+    },
+    {
+      "session_id": "159_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7663892507553101
+    },
+    {
+      "session_id": "15_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.781677782535553
+    },
+    {
+      "session_id": "160_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6564645767211914
+    },
+    {
+      "session_id": "161_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6720291972160339
+    },
+    {
+      "session_id": "162_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6494196653366089
+    },
+    {
+      "session_id": "163_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7877729833126068
+    },
+    {
+      "session_id": "164_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6669672131538391
+    },
+    {
+      "session_id": "165_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7850050926208496
+    },
+    {
+      "session_id": "166_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6771277785301208
+    },
+    {
+      "session_id": "167_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7828291654586792
+    },
+    {
+      "session_id": "168_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7632237076759338
+    },
+    {
+      "session_id": "169_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7837594747543335
+    },
+    {
+      "session_id": "16_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7883869409561157
+    },
+    {
+      "session_id": "170_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6717413663864136
+    },
+    {
+      "session_id": "171_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7882124483585358
+    },
+    {
+      "session_id": "172_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6747804284095764
+    },
+    {
+      "session_id": "173_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6736226677894592
+    },
+    {
+      "session_id": "174_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7790319323539734
+    },
+    {
+      "session_id": "175_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6380754113197327
+    },
+    {
+      "session_id": "176_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7888993918895721
+    },
+    {
+      "session_id": "177_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7820335626602173
+    },
+    {
+      "session_id": "178_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7871000468730927
+    },
+    {
+      "session_id": "179_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6581148505210876
+    },
+    {
+      "session_id": "17_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6720566153526306
+    },
+    {
+      "session_id": "180_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.673730194568634
+    },
+    {
+      "session_id": "181_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.660858154296875
+    },
+    {
+      "session_id": "182_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6391136646270752
+    },
+    {
+      "session_id": "183_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6690903902053833
+    },
+    {
+      "session_id": "184_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7813743352890015
+    },
+    {
+      "session_id": "185_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7673216462135315
+    },
+    {
+      "session_id": "186_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7850197553634644
+    },
+    {
+      "session_id": "187_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6691061854362488
+    },
+    {
+      "session_id": "188_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7652862071990967
+    },
+    {
+      "session_id": "189_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6701461672782898
+    },
+    {
+      "session_id": "18_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.678046464920044
+    },
+    {
+      "session_id": "190_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6698490977287292
+    },
+    {
+      "session_id": "191_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7635349631309509
+    },
+    {
+      "session_id": "192_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6748591065406799
+    },
+    {
+      "session_id": "193_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7812756896018982
+    },
+    {
+      "session_id": "194_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7922215461730957
+    },
+    {
+      "session_id": "195_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7861720025539398
+    },
+    {
+      "session_id": "196_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7652132511138916
+    },
+    {
+      "session_id": "197_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7897933423519135
+    },
+    {
+      "session_id": "198_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7878051996231079
+    },
+    {
+      "session_id": "199_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.64944988489151
+    },
+    {
+      "session_id": "19_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7869078814983368
+    },
+    {
+      "session_id": "1_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7856482565402985
+    },
+    {
+      "session_id": "200_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7656355500221252
+    },
+    {
+      "session_id": "201_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6659798622131348
+    },
+    {
+      "session_id": "202_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.765142023563385
+    },
+    {
+      "session_id": "203_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7643120288848877
+    },
+    {
+      "session_id": "204_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.673922598361969
+    },
+    {
+      "session_id": "205_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7816876769065857
+    },
+    {
+      "session_id": "206_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7653202414512634
+    },
+    {
+      "session_id": "207_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.768943727016449
+    },
+    {
+      "session_id": "208_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.760835587978363
+    },
+    {
+      "session_id": "209_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7821437120437622
+    },
+    {
+      "session_id": "20_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7615728974342346
+    },
+    {
+      "session_id": "210_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7803285717964172
+    },
+    {
+      "session_id": "211_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7858652472496033
+    },
+    {
+      "session_id": "212_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7880545854568481
+    },
+    {
+      "session_id": "213_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6702642440795898
+    },
+    {
+      "session_id": "214_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7870823442935944
+    },
+    {
+      "session_id": "215_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7842557430267334
+    },
+    {
+      "session_id": "216_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6666195392608643
+    },
+    {
+      "session_id": "217_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6753523349761963
+    },
+    {
+      "session_id": "218_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6713491082191467
+    },
+    {
+      "session_id": "219_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6718753576278687
+    },
+    {
+      "session_id": "21_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6737368106842041
+    },
+    {
+      "session_id": "220_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.67486971616745
+    },
+    {
+      "session_id": "221_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6651028990745544
+    },
+    {
+      "session_id": "222_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7878824472427368
+    },
+    {
+      "session_id": "223_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7802342176437378
+    },
+    {
+      "session_id": "224_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6563026905059814
+    },
+    {
+      "session_id": "225_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7829573154449463
+    },
+    {
+      "session_id": "226_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7824020981788635
+    },
+    {
+      "session_id": "227_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7831407785415649
+    },
+    {
+      "session_id": "228_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6584729552268982
+    },
+    {
+      "session_id": "229_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6714953184127808
+    },
+    {
+      "session_id": "22_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6656832098960876
+    },
+    {
+      "session_id": "230_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7629145383834839
+    },
+    {
+      "session_id": "231_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7807481288909912
+    },
+    {
+      "session_id": "232_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.794397234916687
+    },
+    {
+      "session_id": "233_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.781312882900238
+    },
+    {
+      "session_id": "234_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7814458012580872
+    },
+    {
+      "session_id": "235_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6675049066543579
+    },
+    {
+      "session_id": "236_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6750554442405701
+    },
+    {
+      "session_id": "237_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7814738154411316
+    },
+    {
+      "session_id": "238_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7643596529960632
+    },
+    {
+      "session_id": "239_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6788017153739929
+    },
+    {
+      "session_id": "23_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7870146930217743
+    },
+    {
+      "session_id": "240_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6758978962898254
+    },
+    {
+      "session_id": "241_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7584249973297119
+    },
+    {
+      "session_id": "242_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6407611966133118
+    },
+    {
+      "session_id": "243_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7997681796550751
+    },
+    {
+      "session_id": "244_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6760571599006653
+    },
+    {
+      "session_id": "245_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7599726319313049
+    },
+    {
+      "session_id": "246_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6321516633033752
+    },
+    {
+      "session_id": "247_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7653217911720276
+    },
+    {
+      "session_id": "248_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7832064628601074
+    },
+    {
+      "session_id": "249_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6741039156913757
+    },
+    {
+      "session_id": "24_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.679300844669342
+    },
+    {
+      "session_id": "250_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6747073531150818
+    },
+    {
+      "session_id": "251_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6781679391860962
+    },
+    {
+      "session_id": "252_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7974749505519867
+    },
+    {
+      "session_id": "253_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7852594554424286
+    },
+    {
+      "session_id": "254_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7803307771682739
+    },
+    {
+      "session_id": "255_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.767783522605896
+    },
+    {
+      "session_id": "256_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7942466735839844
+    },
+    {
+      "session_id": "257_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6709583401679993
+    },
+    {
+      "session_id": "258_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6607069969177246
+    },
+    {
+      "session_id": "259_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7655311822891235
+    },
+    {
+      "session_id": "25_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6492395401000977
+    },
+    {
+      "session_id": "260_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.664069414138794
+    },
+    {
+      "session_id": "261_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6694625020027161
+    },
+    {
+      "session_id": "262_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7869620323181152
+    },
+    {
+      "session_id": "263_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.5981850028038025
+    },
+    {
+      "session_id": "264_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7912777662277222
+    },
+    {
+      "session_id": "265_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.76181960105896
+    },
+    {
+      "session_id": "266_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7675846815109253
+    },
+    {
+      "session_id": "267_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7814398407936096
+    },
+    {
+      "session_id": "268_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7883795499801636
+    },
+    {
+      "session_id": "269_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6732509136199951
+    },
+    {
+      "session_id": "26_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7867838442325592
+    },
+    {
+      "session_id": "270_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7826809883117676
+    },
+    {
+      "session_id": "271_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.652662992477417
+    },
+    {
+      "session_id": "272_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7876717448234558
+    },
+    {
+      "session_id": "273_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6675564646720886
+    },
+    {
+      "session_id": "274_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7809192538261414
+    },
+    {
+      "session_id": "275_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7662631273269653
+    },
+    {
+      "session_id": "276_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6750385761260986
+    },
+    {
+      "session_id": "277_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7631568312644958
+    },
+    {
+      "session_id": "278_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7852482497692108
+    },
+    {
+      "session_id": "279_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.758956789970398
+    },
+    {
+      "session_id": "27_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6679674386978149
+    },
+    {
+      "session_id": "280_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6691445708274841
+    },
+    {
+      "session_id": "281_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6668747663497925
+    },
+    {
+      "session_id": "282_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7774041891098022
+    },
+    {
+      "session_id": "283_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6331585645675659
+    },
+    {
+      "session_id": "284_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.78216952085495
+    },
+    {
+      "session_id": "285_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7721430063247681
+    },
+    {
+      "session_id": "286_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6706812977790833
+    },
+    {
+      "session_id": "287_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.789967954158783
+    },
+    {
+      "session_id": "288_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.79071906208992
+    },
+    {
+      "session_id": "289_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7826284170150757
+    },
+    {
+      "session_id": "28_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7609193921089172
+    },
+    {
+      "session_id": "290_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6524422764778137
+    },
+    {
+      "session_id": "291_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6640617251396179
+    },
+    {
+      "session_id": "292_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6762277483940125
+    },
+    {
+      "session_id": "293_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7798944115638733
+    },
+    {
+      "session_id": "294_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6716724634170532
+    },
+    {
+      "session_id": "295_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.670128345489502
+    },
+    {
+      "session_id": "296_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6628391742706299
+    },
+    {
+      "session_id": "297_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7814027667045593
+    },
+    {
+      "session_id": "298_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.783156156539917
+    },
+    {
+      "session_id": "299_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6709157824516296
+    },
+    {
+      "session_id": "29_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7876095175743103
+    },
+    {
+      "session_id": "2_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.764123260974884
+    },
+    {
+      "session_id": "300_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6791497468948364
+    },
+    {
+      "session_id": "301_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6703023910522461
+    },
+    {
+      "session_id": "302_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7631010413169861
+    },
+    {
+      "session_id": "303_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.665874183177948
+    },
+    {
+      "session_id": "304_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7636277079582214
+    },
+    {
+      "session_id": "305_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7687501907348633
+    },
+    {
+      "session_id": "306_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7798449397087097
+    },
+    {
+      "session_id": "307_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6756542921066284
+    },
+    {
+      "session_id": "308_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7598696351051331
+    },
+    {
+      "session_id": "309_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7804914116859436
+    },
+    {
+      "session_id": "30_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6726114749908447
+    },
+    {
+      "session_id": "310_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.5929646492004395
+    },
+    {
+      "session_id": "311_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.646274745464325
+    },
+    {
+      "session_id": "312_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7870952785015106
+    },
+    {
+      "session_id": "313_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7818247079849243
+    },
+    {
+      "session_id": "314_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6781727075576782
+    },
+    {
+      "session_id": "315_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.653063178062439
+    },
+    {
+      "session_id": "316_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6429206728935242
+    },
+    {
+      "session_id": "317_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6751819252967834
+    },
+    {
+      "session_id": "318_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7870737910270691
+    },
+    {
+      "session_id": "319_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.773036003112793
+    },
+    {
+      "session_id": "31_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.674176037311554
+    },
+    {
+      "session_id": "320_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7847505807876587
+    },
+    {
+      "session_id": "321_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.674807071685791
+    },
+    {
+      "session_id": "322_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.678337037563324
+    },
+    {
+      "session_id": "323_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.5793941617012024
+    },
+    {
+      "session_id": "324_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7856570482254028
+    },
+    {
+      "session_id": "325_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6743767857551575
+    },
+    {
+      "session_id": "326_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.783991128206253
+    },
+    {
+      "session_id": "327_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6738702654838562
+    },
+    {
+      "session_id": "328_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7838176488876343
+    },
+    {
+      "session_id": "329_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.789271891117096
+    },
+    {
+      "session_id": "32_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6666093468666077
+    },
+    {
+      "session_id": "330_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7816598415374756
+    },
+    {
+      "session_id": "331_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.782339870929718
+    },
+    {
+      "session_id": "332_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7815017104148865
+    },
+    {
+      "session_id": "333_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6709869503974915
+    },
+    {
+      "session_id": "334_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7875587344169617
+    },
+    {
+      "session_id": "335_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7832834124565125
+    },
+    {
+      "session_id": "336_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7800484895706177
+    },
+    {
+      "session_id": "337_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7824202179908752
+    },
+    {
+      "session_id": "338_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7626201510429382
+    },
+    {
+      "session_id": "339_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7871172428131104
+    },
+    {
+      "session_id": "33_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6554962992668152
+    },
+    {
+      "session_id": "340_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7821729183197021
+    },
+    {
+      "session_id": "341_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7925800681114197
+    },
+    {
+      "session_id": "342_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6752418279647827
+    },
+    {
+      "session_id": "343_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.673075795173645
+    },
+    {
+      "session_id": "344_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7809928059577942
+    },
+    {
+      "session_id": "345_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6695719957351685
+    },
+    {
+      "session_id": "346_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6692808270454407
+    },
+    {
+      "session_id": "347_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7880067825317383
+    },
+    {
+      "session_id": "348_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7887775301933289
+    },
+    {
+      "session_id": "349_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7615506649017334
+    },
+    {
+      "session_id": "34_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6742522716522217
+    },
+    {
+      "session_id": "350_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6747387051582336
+    },
+    {
+      "session_id": "351_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7813243865966797
+    },
+    {
+      "session_id": "352_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6723095774650574
+    },
+    {
+      "session_id": "353_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6734569668769836
+    },
+    {
+      "session_id": "354_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6489481925964355
+    },
+    {
+      "session_id": "355_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7923544943332672
+    },
+    {
+      "session_id": "356_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7872731685638428
+    },
+    {
+      "session_id": "357_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6737775802612305
+    },
+    {
+      "session_id": "358_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7821051478385925
+    },
+    {
+      "session_id": "359_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6699733138084412
+    },
+    {
+      "session_id": "35_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7657463550567627
+    },
+    {
+      "session_id": "360_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7798355221748352
+    },
+    {
+      "session_id": "361_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.658080518245697
+    },
+    {
+      "session_id": "362_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6740042567253113
+    },
+    {
+      "session_id": "363_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6720011830329895
+    },
+    {
+      "session_id": "364_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7630717754364014
+    },
+    {
+      "session_id": "365_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7599897384643555
+    },
+    {
+      "session_id": "366_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7691437602043152
+    },
+    {
+      "session_id": "367_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6583531498908997
+    },
+    {
+      "session_id": "368_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6436589360237122
+    },
+    {
+      "session_id": "369_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.781382143497467
+    },
+    {
+      "session_id": "36_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6668839454650879
+    },
+    {
+      "session_id": "370_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7654579877853394
+    },
+    {
+      "session_id": "371_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6550418734550476
+    },
+    {
+      "session_id": "372_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7944780886173248
+    },
+    {
+      "session_id": "373_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7883639633655548
+    },
+    {
+      "session_id": "374_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7833628058433533
+    },
+    {
+      "session_id": "375_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7609249353408813
+    },
+    {
+      "session_id": "376_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6741863489151001
+    },
+    {
+      "session_id": "377_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6698155999183655
+    },
+    {
+      "session_id": "378_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6532745361328125
+    },
+    {
+      "session_id": "379_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.666765034198761
+    },
+    {
+      "session_id": "37_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7798165678977966
+    },
+    {
+      "session_id": "380_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7821753621101379
+    },
+    {
+      "session_id": "381_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7822635769844055
+    },
+    {
+      "session_id": "382_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6709973812103271
+    },
+    {
+      "session_id": "383_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6681320667266846
+    },
+    {
+      "session_id": "384_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6706927418708801
+    },
+    {
+      "session_id": "385_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7650569677352905
+    },
+    {
+      "session_id": "386_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7869621515274048
+    },
+    {
+      "session_id": "387_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6763423085212708
+    },
+    {
+      "session_id": "388_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6598519682884216
+    },
+    {
+      "session_id": "389_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7827776670455933
+    },
+    {
+      "session_id": "38_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7834819555282593
+    },
+    {
+      "session_id": "390_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6696400046348572
+    },
+    {
+      "session_id": "391_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7932943403720856
+    },
+    {
+      "session_id": "392_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7800582051277161
+    },
+    {
+      "session_id": "393_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7814807295799255
+    },
+    {
+      "session_id": "394_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.5797714591026306
+    },
+    {
+      "session_id": "395_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6728413701057434
+    },
+    {
+      "session_id": "396_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7627345323562622
+    },
+    {
+      "session_id": "397_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7807914614677429
+    },
+    {
+      "session_id": "398_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7830209136009216
+    },
+    {
+      "session_id": "399_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7642847299575806
+    },
+    {
+      "session_id": "39_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.757383406162262
+    },
+    {
+      "session_id": "3_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.79837766289711
+    },
+    {
+      "session_id": "400_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.669623851776123
+    },
+    {
+      "session_id": "401_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.767040491104126
+    },
+    {
+      "session_id": "402_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7997284233570099
+    },
+    {
+      "session_id": "403_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6563836932182312
+    },
+    {
+      "session_id": "404_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7584171891212463
+    },
+    {
+      "session_id": "405_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7899302840232849
+    },
+    {
+      "session_id": "406_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7822676301002502
+    },
+    {
+      "session_id": "407_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7811899185180664
+    },
+    {
+      "session_id": "408_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6759696006774902
+    },
+    {
+      "session_id": "409_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7866195440292358
+    },
+    {
+      "session_id": "40_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7611067891120911
+    },
+    {
+      "session_id": "410_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6729542016983032
+    },
+    {
+      "session_id": "411_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.787555068731308
+    },
+    {
+      "session_id": "412_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7806727290153503
+    },
+    {
+      "session_id": "413_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7861947417259216
+    },
+    {
+      "session_id": "414_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7804973721504211
+    },
+    {
+      "session_id": "415_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6746931076049805
+    },
+    {
+      "session_id": "416_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6757857203483582
+    },
+    {
+      "session_id": "417_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6751394271850586
+    },
+    {
+      "session_id": "418_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6728464961051941
+    },
+    {
+      "session_id": "419_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7699536681175232
+    },
+    {
+      "session_id": "41_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.5940412878990173
+    },
+    {
+      "session_id": "420_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7922568023204803
+    },
+    {
+      "session_id": "421_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6689063906669617
+    },
+    {
+      "session_id": "422_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7815611362457275
+    },
+    {
+      "session_id": "423_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7970491647720337
+    },
+    {
+      "session_id": "424_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7821218371391296
+    },
+    {
+      "session_id": "425_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6698936820030212
+    },
+    {
+      "session_id": "426_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6195111870765686
+    },
+    {
+      "session_id": "427_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6626600623130798
+    },
+    {
+      "session_id": "428_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7822412252426147
+    },
+    {
+      "session_id": "429_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7823150753974915
+    },
+    {
+      "session_id": "42_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6731021404266357
+    },
+    {
+      "session_id": "430_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7661365866661072
+    },
+    {
+      "session_id": "431_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7911181151866913
+    },
+    {
+      "session_id": "432_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7863585352897644
+    },
+    {
+      "session_id": "433_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6580581665039062
+    },
+    {
+      "session_id": "434_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7871097922325134
+    },
+    {
+      "session_id": "435_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7884872853755951
+    },
+    {
+      "session_id": "436_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6644144058227539
+    },
+    {
+      "session_id": "437_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7891481816768646
+    },
+    {
+      "session_id": "438_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7872725129127502
+    },
+    {
+      "session_id": "439_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.762312114238739
+    },
+    {
+      "session_id": "43_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.781277596950531
+    },
+    {
+      "session_id": "440_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7799249291419983
+    },
+    {
+      "session_id": "441_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7797268629074097
+    },
+    {
+      "session_id": "442_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7632321715354919
+    },
+    {
+      "session_id": "443_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6803233027458191
+    },
+    {
+      "session_id": "444_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6772803068161011
+    },
+    {
+      "session_id": "445_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7633336782455444
+    },
+    {
+      "session_id": "446_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7817704677581787
+    },
+    {
+      "session_id": "447_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7841033041477203
+    },
+    {
+      "session_id": "448_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7639729380607605
+    },
+    {
+      "session_id": "449_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.65840744972229
+    },
+    {
+      "session_id": "44_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7849341034889221
+    },
+    {
+      "session_id": "450_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7800630927085876
+    },
+    {
+      "session_id": "451_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6720130443572998
+    },
+    {
+      "session_id": "452_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7816748023033142
+    },
+    {
+      "session_id": "453_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7908378541469574
+    },
+    {
+      "session_id": "454_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7612594366073608
+    },
+    {
+      "session_id": "455_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7826101183891296
+    },
+    {
+      "session_id": "456_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.674920380115509
+    },
+    {
+      "session_id": "457_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6680009365081787
+    },
+    {
+      "session_id": "458_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6701549291610718
+    },
+    {
+      "session_id": "459_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7793965935707092
+    },
+    {
+      "session_id": "45_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6710700392723083
+    },
+    {
+      "session_id": "460_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.662229597568512
+    },
+    {
+      "session_id": "461_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7868847846984863
+    },
+    {
+      "session_id": "462_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6587948203086853
+    },
+    {
+      "session_id": "463_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7844987511634827
+    },
+    {
+      "session_id": "464_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7634068727493286
+    },
+    {
+      "session_id": "465_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7882425487041473
+    },
+    {
+      "session_id": "466_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6690984964370728
+    },
+    {
+      "session_id": "467_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6550898551940918
+    },
+    {
+      "session_id": "468_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7849187850952148
+    },
+    {
+      "session_id": "469_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7896712124347687
+    },
+    {
+      "session_id": "46_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7943005263805389
+    },
+    {
+      "session_id": "470_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7810521721839905
+    },
+    {
+      "session_id": "471_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7879976332187653
+    },
+    {
+      "session_id": "472_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7852867543697357
+    },
+    {
+      "session_id": "473_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7906275987625122
+    },
+    {
+      "session_id": "474_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.769679844379425
+    },
+    {
+      "session_id": "475_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7808322906494141
+    },
+    {
+      "session_id": "476_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6594650149345398
+    },
+    {
+      "session_id": "477_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6687970161437988
+    },
+    {
+      "session_id": "478_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6778026819229126
+    },
+    {
+      "session_id": "479_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.758335530757904
+    },
+    {
+      "session_id": "47_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6753283143043518
+    },
+    {
+      "session_id": "480_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7803941369056702
+    },
+    {
+      "session_id": "481_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7872723937034607
+    },
+    {
+      "session_id": "482_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.766589879989624
+    },
+    {
+      "session_id": "483_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7814934849739075
+    },
+    {
+      "session_id": "484_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6704030632972717
+    },
+    {
+      "session_id": "485_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6668503284454346
+    },
+    {
+      "session_id": "486_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7841941714286804
+    },
+    {
+      "session_id": "487_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7792407870292664
+    },
+    {
+      "session_id": "488_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7820708751678467
+    },
+    {
+      "session_id": "489_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6504756808280945
+    },
+    {
+      "session_id": "48_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7787927389144897
+    },
+    {
+      "session_id": "490_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7891278564929962
+    },
+    {
+      "session_id": "491_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6741479635238647
+    },
+    {
+      "session_id": "492_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6316843628883362
+    },
+    {
+      "session_id": "493_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7940190732479095
+    },
+    {
+      "session_id": "494_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7791662216186523
+    },
+    {
+      "session_id": "495_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7800719141960144
+    },
+    {
+      "session_id": "496_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6705640554428101
+    },
+    {
+      "session_id": "497_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6645938158035278
+    },
+    {
+      "session_id": "498_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7638798952102661
+    },
+    {
+      "session_id": "499_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7618163228034973
+    },
+    {
+      "session_id": "49_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6787420511245728
+    },
+    {
+      "session_id": "4_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6709535717964172
+    },
+    {
+      "session_id": "50_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7699885368347168
+    },
+    {
+      "session_id": "51_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7813662886619568
+    },
+    {
+      "session_id": "52_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.791027158498764
+    },
+    {
+      "session_id": "53_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7650994062423706
+    },
+    {
+      "session_id": "54_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7868560552597046
+    },
+    {
+      "session_id": "55_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7943432033061981
+    },
+    {
+      "session_id": "56_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6638361215591431
+    },
+    {
+      "session_id": "57_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6731802225112915
+    },
+    {
+      "session_id": "58_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6517400145530701
+    },
+    {
+      "session_id": "59_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7936325073242188
+    },
+    {
+      "session_id": "5_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7683109641075134
+    },
+    {
+      "session_id": "60_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6511145234107971
+    },
+    {
+      "session_id": "61_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7807217836380005
+    },
+    {
+      "session_id": "62_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7645057439804077
+    },
+    {
+      "session_id": "63_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6647800207138062
+    },
+    {
+      "session_id": "64_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7611905336380005
+    },
+    {
+      "session_id": "65_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7805247902870178
+    },
+    {
+      "session_id": "66_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6323873400688171
+    },
+    {
+      "session_id": "67_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7858847975730896
+    },
+    {
+      "session_id": "68_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6764222383499146
+    },
+    {
+      "session_id": "69_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7800038456916809
+    },
+    {
+      "session_id": "6_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6727738976478577
+    },
+    {
+      "session_id": "70_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6642799973487854
+    },
+    {
+      "session_id": "71_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7658160924911499
+    },
+    {
+      "session_id": "72_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7858729660511017
+    },
+    {
+      "session_id": "73_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7820044755935669
+    },
+    {
+      "session_id": "74_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.764400064945221
+    },
+    {
+      "session_id": "75_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6487776637077332
+    },
+    {
+      "session_id": "76_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6677082180976868
+    },
+    {
+      "session_id": "77_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6737645268440247
+    },
+    {
+      "session_id": "78_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7818998694419861
+    },
+    {
+      "session_id": "79_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6724268794059753
+    },
+    {
+      "session_id": "7_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7893527150154114
+    },
+    {
+      "session_id": "80_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6563447713851929
+    },
+    {
+      "session_id": "81_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6704646348953247
+    },
+    {
+      "session_id": "82_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7802678942680359
+    },
+    {
+      "session_id": "83_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7624523043632507
+    },
+    {
+      "session_id": "84_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7659762501716614
+    },
+    {
+      "session_id": "85_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7814261317253113
+    },
+    {
+      "session_id": "86_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7796816825866699
+    },
+    {
+      "session_id": "87_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7633998394012451
+    },
+    {
+      "session_id": "88_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7662122249603271
+    },
+    {
+      "session_id": "89_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7868667244911194
+    },
+    {
+      "session_id": "8_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7880316376686096
+    },
+    {
+      "session_id": "90_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7839879393577576
+    },
+    {
+      "session_id": "91_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6724148988723755
+    },
+    {
+      "session_id": "92_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7620140314102173
+    },
+    {
+      "session_id": "93_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7685274481773376
+    },
+    {
+      "session_id": "94_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.7902864217758179
+    },
+    {
+      "session_id": "95_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6685258746147156
+    },
+    {
+      "session_id": "96_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6741122603416443
+    },
+    {
+      "session_id": "97_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6718118190765381
+    },
+    {
+      "session_id": "98_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6506145596504211
+    },
+    {
+      "session_id": "99_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.791876345872879
+    },
+    {
+      "session_id": "9_",
+      "domain": "dbgan_synthetic_bot",
+      "true_label": 1,
+      "p_bot": 0.6722031831741333
+    }
+  ]
+}

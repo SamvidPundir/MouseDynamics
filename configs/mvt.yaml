@@ -1,0 +1,27 @@
+# Multi-View Transformer (MIM-Net in the code): settings of the reported model.
+# Reference values. The scripts take these as command-line flags
+# (scripts/train_multitask_mimnet.py); this file documents the defaults used.
+data:
+  prefix_grid_seconds: [0.5, 1.0, 2.0, 5.0, 10.0]   # training examples per session
+  normalize: session        # isotropic, by the larger side of the prefix bounding box
+  window_len: 128           # events per window (shorter prefixes are padded + masked)
+  stride: 64                # training stride; evaluation uses stride = window_len
+model:
+  d_model: 64
+  nhead: 4
+  num_layers: 2
+  dim_feedforward: 128
+  dropout: 0.1
+  fusion: gated             # raw view (7 features) + engineered view (12 features)
+  use_aux: true             # auxiliary inputs incl. the task flag
+training:
+  epochs: 20
+  steps_per_epoch: 50
+  batch_size: 32
+  lr: 3.0e-4
+  loss: BCE + 0.1 * SupCon
+  contrastive_weight: 0.1
+  temperature: 0.1
+evaluation:
+  n_folds: 5                # per-generator holdout
+  threshold: 5% FPR on a 15% inner human validation split

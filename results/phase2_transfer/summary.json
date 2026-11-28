@@ -1,0 +1,459 @@
+{
+  "note": "Cross-dataset test: final multi-task models (trained on Phase-1 + DELBOT) scored on Phase-2.\n\nPhase-2 is a separate web bot-detection collection (same task family as\nPhase-1, different sessions, users and recording period). Labels come from\nthe data folders (humans/ vs bots/). Caveat: Phase-2 humans and bots were\nrecorded on different servers and dates.\n\nModels: multi-task GBM seeds in runs/multitask_gbm_seed_*, multi-task MIM-Net\nruns/multitask_mimnet_seed_0. Every session gets the web task flag. Scores are\ncausal prefixes (first W seconds). Operating threshold per model and prefix =\n95th percentile of the model's scores on Phase-1 *training* humans (in-sample\nfor those humans; nothing is fitted on Phase-2).",
+  "phase2_sessions": {
+    "human": 59,
+    "moderate_bot": 120,
+    "advanced_bot": 120
+  },
+  "phase2_human_users": 42,
+  "gbm": {
+    "multitask_gbm_seed_0": {
+      "0.5": {
+        "humans": 57,
+        "bots": 240,
+        "roc_auc": 1.0,
+        "roc_auc_95ci": [
+          0.9999999999999999,
+          1.0
+        ],
+        "threshold_from_phase1_train_humans": 0.014852918457861651,
+        "fpr_at_threshold": 0.3508771929824561,
+        "tpr_at_threshold": 1.0,
+        "moderate_bot_roc_auc": 1.0,
+        "moderate_bot_tpr_at_threshold": 1.0,
+        "advanced_bot_roc_auc": 1.0,
+        "advanced_bot_tpr_at_threshold": 1.0
+      },
+      "1": {
+        "humans": 57,
+        "bots": 240,
+        "roc_auc": 1.0,
+        "roc_auc_95ci": [
+          0.9999999999999999,
+          1.0
+        ],
+        "threshold_from_phase1_train_humans": 0.0058233629589899815,
+        "fpr_at_threshold": 0.42105263157894735,
+        "tpr_at_threshold": 1.0,
+        "moderate_bot_roc_auc": 1.0,
+        "moderate_bot_tpr_at_threshold": 1.0,
+        "advanced_bot_roc_auc": 1.0,
+        "advanced_bot_tpr_at_threshold": 1.0
+      },
+      "2": {
+        "humans": 57,
+        "bots": 240,
+        "roc_auc": 0.9978070175438597,
+        "roc_auc_95ci": [
+          0.9946845272745677,
+          0.9997779499678392
+        ],
+        "threshold_from_phase1_train_humans": 0.004659270003901032,
+        "fpr_at_threshold": 0.38596491228070173,
+        "tpr_at_threshold": 1.0,
+        "moderate_bot_roc_auc": 0.9956140350877194,
+        "moderate_bot_tpr_at_threshold": 1.0,
+        "advanced_bot_roc_auc": 1.0,
+        "advanced_bot_tpr_at_threshold": 1.0
+      },
+      "5": {
+        "humans": 58,
+        "bots": 240,
+        "roc_auc": 0.9870689655172413,
+        "roc_auc_95ci": [
+          0.9764657065001545,
+          0.9950011013215859
+        ],
+        "threshold_from_phase1_train_humans": 0.003093600713857875,
+        "fpr_at_threshold": 0.3793103448275862,
+        "tpr_at_threshold": 0.9958333333333333,
+        "moderate_bot_roc_auc": 0.9795977011494252,
+        "moderate_bot_tpr_at_threshold": 1.0,
+        "advanced_bot_roc_auc": 0.9945402298850575,
+        "advanced_bot_tpr_at_threshold": 0.9916666666666667
+      }
+    },
+    "multitask_gbm_seed_1": {
+      "0.5": {
+        "humans": 57,
+        "bots": 240,
+        "roc_auc": 0.9999269005847953,
+        "roc_auc_95ci": [
+          0.999545123187276,
+          1.0
+        ],
+        "threshold_from_phase1_train_humans": 0.013839270731625287,
+        "fpr_at_threshold": 0.3333333333333333,
+        "tpr_at_threshold": 1.0,
+        "moderate_bot_roc_auc": 1.0,
+        "moderate_bot_tpr_at_threshold": 1.0,
+        "advanced_bot_roc_auc": 0.9998538011695906,
+        "advanced_bot_tpr_at_threshold": 1.0
+      },
+      "1": {
+        "humans": 57,
+        "bots": 240,
+        "roc_auc": 1.0,
+        "roc_auc_95ci": [
+          0.9999999999999999,
+          1.0
+        ],
+        "threshold_from_phase1_train_humans": 0.008177208021574702,
+        "fpr_at_threshold": 0.3508771929824561,
+        "tpr_at_threshold": 1.0,
+        "moderate_bot_roc_auc": 1.0,
+        "moderate_bot_tpr_at_threshold": 1.0,
+        "advanced_bot_roc_auc": 1.0,
+        "advanced_bot_tpr_at_threshold": 1.0
+      },
+      "2": {
+        "humans": 57,
+        "bots": 240,
+        "roc_auc": 0.9980263157894738,
+        "roc_auc_95ci": [
+          0.995038772658965,
+          0.9997820241029756
+        ],
+        "threshold_from_phase1_train_humans": 0.009161945752564462,
+        "fpr_at_threshold": 0.2807017543859649,
+        "tpr_at_threshold": 1.0,
+        "moderate_bot_roc_auc": 0.9960526315789474,
+        "moderate_bot_tpr_at_threshold": 1.0,
+        "advanced_bot_roc_auc": 1.0,
+        "advanced_bot_tpr_at_threshold": 1.0
+      },
+      "5": {
+        "humans": 58,
+        "bots": 240,
+        "roc_auc": 0.9733477011494253,
+        "roc_auc_95ci": [
+          0.9553283932879241,
+          0.9867424265349313
+        ],
+        "threshold_from_phase1_train_humans": 0.0029391917878298264,
+        "fpr_at_threshold": 0.39655172413793105,
+        "tpr_at_threshold": 0.9875,
+        "moderate_bot_roc_auc": 0.9510057471264368,
+        "moderate_bot_tpr_at_threshold": 0.975,
+        "advanced_bot_roc_auc": 0.9956896551724138,
+        "advanced_bot_tpr_at_threshold": 1.0
+      }
+    },
+    "multitask_gbm_seed_2": {
+      "0.5": {
+        "humans": 57,
+        "bots": 240,
+        "roc_auc": 1.0,
+        "roc_auc_95ci": [
+          0.9999999999999999,
+          1.0
+        ],
+        "threshold_from_phase1_train_humans": 0.01408997798244299,
+        "fpr_at_threshold": 0.3333333333333333,
+        "tpr_at_threshold": 1.0,
+        "moderate_bot_roc_auc": 1.0,
+        "moderate_bot_tpr_at_threshold": 1.0,
+        "advanced_bot_roc_auc": 1.0,
+        "advanced_bot_tpr_at_threshold": 1.0
+      },
+      "1": {
+        "humans": 57,
+        "bots": 240,
+        "roc_auc": 1.0,
+        "roc_auc_95ci": [
+          0.9999999999999999,
+          1.0
+        ],
+        "threshold_from_phase1_train_humans": 0.031318492878128115,
+        "fpr_at_threshold": 0.15789473684210525,
+        "tpr_at_threshold": 1.0,
+        "moderate_bot_roc_auc": 1.0,
+        "moderate_bot_tpr_at_threshold": 1.0,
+        "advanced_bot_roc_auc": 1.0,
+        "advanced_bot_tpr_at_threshold": 1.0
+      },
+      "2": {
+        "humans": 57,
+        "bots": 240,
+        "roc_auc": 0.9994883040935674,
+        "roc_auc_95ci": [
+          0.9980982382567645,
+          1.0
+        ],
+        "threshold_from_phase1_train_humans": 0.005880026295517987,
+        "fpr_at_threshold": 0.3157894736842105,
+        "tpr_at_threshold": 1.0,
+        "moderate_bot_roc_auc": 0.9989766081871345,
+        "moderate_bot_tpr_at_threshold": 1.0,
+        "advanced_bot_roc_auc": 1.0,
+        "advanced_bot_tpr_at_threshold": 1.0
+      },
+      "5": {
+        "humans": 58,
+        "bots": 240,
+        "roc_auc": 0.9823275862068965,
+        "roc_auc_95ci": [
+          0.9696800498316415,
+          0.9919693470437667
+        ],
+        "threshold_from_phase1_train_humans": 0.0028404589966850493,
+        "fpr_at_threshold": 0.3793103448275862,
+        "tpr_at_threshold": 0.9958333333333333,
+        "moderate_bot_roc_auc": 0.9709770114942529,
+        "moderate_bot_tpr_at_threshold": 1.0,
+        "advanced_bot_roc_auc": 0.9936781609195402,
+        "advanced_bot_tpr_at_threshold": 0.9916666666666667
+      }
+    },
+    "multitask_gbm_seed_3": {
+      "0.5": {
+        "humans": 57,
+        "bots": 240,
+        "roc_auc": 1.0,
+        "roc_auc_95ci": [
+          0.9999999999999999,
+          1.0
+        ],
+        "threshold_from_phase1_train_humans": 0.008251064143248008,
+        "fpr_at_threshold": 0.49122807017543857,
+        "tpr_at_threshold": 1.0,
+        "moderate_bot_roc_auc": 1.0,
+        "moderate_bot_tpr_at_threshold": 1.0,
+        "advanced_bot_roc_auc": 1.0,
+        "advanced_bot_tpr_at_threshold": 1.0
+      },
+      "1": {
+        "humans": 57,
+        "bots": 240,
+        "roc_auc": 1.0,
+        "roc_auc_95ci": [
+          0.9999999999999999,
+          1.0
+        ],
+        "threshold_from_phase1_train_humans": 0.009259178741375404,
+        "fpr_at_threshold": 0.2982456140350877,
+        "tpr_at_threshold": 1.0,
+        "moderate_bot_roc_auc": 1.0,
+        "moderate_bot_tpr_at_threshold": 1.0,
+        "advanced_bot_roc_auc": 1.0,
+        "advanced_bot_tpr_at_threshold": 1.0
+      },
+      "2": {
+        "humans": 57,
+        "bots": 240,
+        "roc_auc": 0.9973684210526316,
+        "roc_auc_95ci": [
+          0.9938145756919591,
+          0.9997416366250251
+        ],
+        "threshold_from_phase1_train_humans": 0.004527357474456036,
+        "fpr_at_threshold": 0.40350877192982454,
+        "tpr_at_threshold": 1.0,
+        "moderate_bot_roc_auc": 0.9947368421052631,
+        "moderate_bot_tpr_at_threshold": 1.0,
+        "advanced_bot_roc_auc": 1.0,
+        "advanced_bot_tpr_at_threshold": 1.0
+      },
+      "5": {
+        "humans": 58,
+        "bots": 240,
+        "roc_auc": 0.9746408045977012,
+        "roc_auc_95ci": [
+          0.957893714237517,
+          0.9875957867866683
+        ],
+        "threshold_from_phase1_train_humans": 0.0033570800502474253,
+        "fpr_at_threshold": 0.39655172413793105,
+        "tpr_at_threshold": 0.9833333333333333,
+        "moderate_bot_roc_auc": 0.9535919540229885,
+        "moderate_bot_tpr_at_threshold": 0.9666666666666667,
+        "advanced_bot_roc_auc": 0.9956896551724138,
+        "advanced_bot_tpr_at_threshold": 1.0
+      }
+    },
+    "multitask_gbm_seed_4": {
+      "0.5": {
+        "humans": 57,
+        "bots": 240,
+        "roc_auc": 1.0,
+        "roc_auc_95ci": [
+          0.9999999999999999,
+          1.0
+        ],
+        "threshold_from_phase1_train_humans": 0.00880343395180329,
+        "fpr_at_threshold": 0.40350877192982454,
+        "tpr_at_threshold": 1.0,
+        "moderate_bot_roc_auc": 1.0,
+        "moderate_bot_tpr_at_threshold": 1.0,
+        "advanced_bot_roc_auc": 1.0,
+        "advanced_bot_tpr_at_threshold": 1.0
+      },
+      "1": {
+        "humans": 57,
+        "bots": 240,
+        "roc_auc": 1.0,
+        "roc_auc_95ci": [
+          0.9999999999999999,
+          1.0
+        ],
+        "threshold_from_phase1_train_humans": 0.0065957860338144245,
+        "fpr_at_threshold": 0.3508771929824561,
+        "tpr_at_threshold": 1.0,
+        "moderate_bot_roc_auc": 1.0,
+        "moderate_bot_tpr_at_threshold": 1.0,
+        "advanced_bot_roc_auc": 1.0,
+        "advanced_bot_tpr_at_threshold": 1.0
+      },
+      "2": {
+        "humans": 57,
+        "bots": 240,
+        "roc_auc": 0.9994152046783625,
+        "roc_auc_95ci": [
+          0.9979672514416039,
+          1.0
+        ],
+        "threshold_from_phase1_train_humans": 0.00452118674252667,
+        "fpr_at_threshold": 0.3333333333333333,
+        "tpr_at_threshold": 1.0,
+        "moderate_bot_roc_auc": 0.9988304093567252,
+        "moderate_bot_tpr_at_threshold": 1.0,
+        "advanced_bot_roc_auc": 1.0,
+        "advanced_bot_tpr_at_threshold": 1.0
+      },
+      "5": {
+        "humans": 58,
+        "bots": 240,
+        "roc_auc": 0.9896551724137932,
+        "roc_auc_95ci": [
+          0.9793549952022985,
+          0.9961971406142154
+        ],
+        "threshold_from_phase1_train_humans": 0.0037282221505864957,
+        "fpr_at_threshold": 0.29310344827586204,
+        "tpr_at_threshold": 0.9958333333333333,
+        "moderate_bot_roc_auc": 0.9810344827586208,
+        "moderate_bot_tpr_at_threshold": 0.9916666666666667,
+        "advanced_bot_roc_auc": 0.9982758620689655,
+        "advanced_bot_tpr_at_threshold": 1.0
+      }
+    }
+  },
+  "mimnet": {
+    "multitask_mimnet_seed_0": {
+      "0.5": {
+        "humans": 57,
+        "bots": 240,
+        "roc_auc": 0.9507309941520468,
+        "roc_auc_95ci": [
+          0.9240600005692654,
+          0.9736590355323733
+        ],
+        "threshold_from_phase1_train_humans": 0.013169482443481678,
+        "fpr_at_threshold": 0.19298245614035087,
+        "tpr_at_threshold": 0.9083333333333333,
+        "moderate_bot_roc_auc": 0.9033625730994153,
+        "moderate_bot_tpr_at_threshold": 0.8166666666666667,
+        "advanced_bot_roc_auc": 0.9980994152046784,
+        "advanced_bot_tpr_at_threshold": 1.0
+      },
+      "1": {
+        "humans": 57,
+        "bots": 240,
+        "roc_auc": 0.9375730994152047,
+        "roc_auc_95ci": [
+          0.9085980758787475,
+          0.9623069697014608
+        ],
+        "threshold_from_phase1_train_humans": 0.016125180292874564,
+        "fpr_at_threshold": 0.21052631578947367,
+        "tpr_at_threshold": 0.875,
+        "moderate_bot_roc_auc": 0.8769005847953216,
+        "moderate_bot_tpr_at_threshold": 0.75,
+        "advanced_bot_roc_auc": 0.9982456140350878,
+        "advanced_bot_tpr_at_threshold": 1.0
+      },
+      "2": {
+        "humans": 57,
+        "bots": 240,
+        "roc_auc": 0.9595029239766082,
+        "roc_auc_95ci": [
+          0.9368405724423869,
+          0.9776910419385377
+        ],
+        "threshold_from_phase1_train_humans": 0.01438018837943673,
+        "fpr_at_threshold": 0.2982456140350877,
+        "tpr_at_threshold": 0.925,
+        "moderate_bot_roc_auc": 0.9190058479532164,
+        "moderate_bot_tpr_at_threshold": 0.85,
+        "advanced_bot_roc_auc": 1.0,
+        "advanced_bot_tpr_at_threshold": 1.0
+      },
+      "5": {
+        "humans": 58,
+        "bots": 240,
+        "roc_auc": 0.984698275862069,
+        "roc_auc_95ci": [
+          0.9693949591840901,
+          0.996404265879228
+        ],
+        "threshold_from_phase1_train_humans": 0.012766706757247441,
+        "fpr_at_threshold": 0.22413793103448276,
+        "tpr_at_threshold": 0.9916666666666667,
+        "moderate_bot_roc_auc": 0.9718390804597703,
+        "moderate_bot_tpr_at_threshold": 0.9833333333333333,
+        "advanced_bot_roc_auc": 0.9975574712643678,
+        "advanced_bot_tpr_at_threshold": 1.0
+      }
+    }
+  },
+  "gbm_mean_over_seeds": {
+    "0.5": {
+      "humans": 57.0,
+      "bots": 240.0,
+      "roc_auc": 0.9999853801169591,
+      "threshold_from_phase1_train_humans": 0.011967333053396246,
+      "fpr_at_threshold": 0.38245614035087716,
+      "tpr_at_threshold": 1.0,
+      "moderate_bot_roc_auc": 1.0,
+      "moderate_bot_tpr_at_threshold": 1.0,
+      "advanced_bot_roc_auc": 0.9999707602339182,
+      "advanced_bot_tpr_at_threshold": 1.0
+    },
+    "1": {
+      "humans": 57.0,
+      "bots": 240.0,
+      "roc_auc": 1.0,
+      "threshold_from_phase1_train_humans": 0.012234805726776526,
+      "fpr_at_threshold": 0.3157894736842105,
+      "tpr_at_threshold": 1.0,
+      "moderate_bot_roc_auc": 1.0,
+      "moderate_bot_tpr_at_threshold": 1.0,
+      "advanced_bot_roc_auc": 1.0,
+      "advanced_bot_tpr_at_threshold": 1.0
+    },
+    "2": {
+      "humans": 57.0,
+      "bots": 240.0,
+      "roc_auc": 0.998421052631579,
+      "threshold_from_phase1_train_humans": 0.005749957253793238,
+      "fpr_at_threshold": 0.343859649122807,
+      "tpr_at_threshold": 1.0,
+      "moderate_bot_roc_auc": 0.996842105263158,
+      "moderate_bot_tpr_at_threshold": 1.0,
+      "advanced_bot_roc_auc": 1.0,
+      "advanced_bot_tpr_at_threshold": 1.0
+    },
+    "5": {
+      "humans": 58.0,
+      "bots": 240.0,
+      "roc_auc": 0.9814080459770116,
+      "threshold_from_phase1_train_humans": 0.0031917107398413344,
+      "fpr_at_threshold": 0.3689655172413793,
+      "tpr_at_threshold": 0.9916666666666668,
+      "moderate_bot_roc_auc": 0.9672413793103448,
+      "moderate_bot_tpr_at_threshold": 0.9866666666666667,
+      "advanced_bot_roc_auc": 0.9955747126436781,
+      "advanced_bot_tpr_at_threshold": 0.9966666666666667
+    }
+  }
+}

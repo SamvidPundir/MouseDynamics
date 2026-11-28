@@ -1,0 +1,301 @@
+{
+  "model": "MIM-Net",
+  "metrics_at_0_5": {
+    "threshold": 0.5,
+    "accuracy": 0.5,
+    "balanced_accuracy": 0.5,
+    "precision": 0.5,
+    "recall": 1.0,
+    "f1": 0.6666666666666666,
+    "roc_auc": 1.0,
+    "pr_auc": 1.0,
+    "confusion_matrix": [
+      [
+        0,
+        15
+      ],
+      [
+        0,
+        15
+      ]
+    ]
+  },
+  "metrics_at_validation_threshold": {
+    "threshold": 0.6226733982563019,
+    "accuracy": 0.7,
+    "balanced_accuracy": 0.7,
+    "precision": 1.0,
+    "recall": 0.4,
+    "f1": 0.5714285714285714,
+    "roc_auc": 1.0,
+    "pr_auc": 1.0,
+    "confusion_matrix": [
+      [
+        15,
+        0
+      ],
+      [
+        9,
+        6
+      ]
+    ]
+  },
+  "thresholds": {
+    "classification_validation_selected": 0.6226733982563019,
+    "novelty_validation_calibrated_95th_percentile": 2.108781576156616
+  },
+  "evaluated_sessions": 30,
+  "evaluated_humans": 15,
+  "evaluated_bots": 15,
+  "skipped_sessions": {},
+  "predictions": {
+    "g2gh9qmk9krld14h5uojlg7g10": {
+      "true_label": 0,
+      "p_bot": 0.6171506613115721,
+      "predicted_at_0_5": 1,
+      "predicted_at_validation_threshold": 0,
+      "novelty_score": 2.8617093563079834,
+      "flagged_novel": true
+    },
+    "kaodsjbnqm7umgfvao63d3rihb": {
+      "true_label": 0,
+      "p_bot": 0.6180675620069871,
+      "predicted_at_0_5": 1,
+      "predicted_at_validation_threshold": 0,
+      "novelty_score": 2.950502872467041,
+      "flagged_novel": true
+    },
+    "1aqgqrcuurlmvvbbpirvsh7e53": {
+      "true_label": 0,
+      "p_bot": 0.6161185366412004,
+      "predicted_at_0_5": 1,
+      "predicted_at_validation_threshold": 0,
+      "novelty_score": 2.606797933578491,
+      "flagged_novel": true
+    },
+    "igbeqcjnbst8afmoi4sg6tn669": {
+      "true_label": 0,
+      "p_bot": 0.615900196478917,
+      "predicted_at_0_5": 1,
+      "predicted_at_validation_threshold": 0,
+      "novelty_score": 2.70682692527771,
+      "flagged_novel": true
+    },
+    "vopb1c4o3o2dpsov8jinbbou5h": {
+      "true_label": 0,
+      "p_bot": 0.6150717812476398,
+      "predicted_at_0_5": 1,
+      "predicted_at_validation_threshold": 0,
+      "novelty_score": 2.5867714881896973,
+      "flagged_novel": true
+    },
+    "mlrcehe439iiene6e485tni66i": {
+      "true_label": 0,
+      "p_bot": 0.6159400704659914,
+      "predicted_at_0_5": 1,
+      "predicted_at_validation_threshold": 0,
+      "novelty_score": 2.6496222019195557,
+      "flagged_novel": true
+    },
+    "ss0e28413uif2hd88q186t7tj8": {
+      "true_label": 0,
+      "p_bot": 0.6161402953120897,
+      "predicted_at_0_5": 1,
+      "predicted_at_validation_threshold": 0,
+      "novelty_score": 2.6682562828063965,
+      "flagged_novel": true
+    },
+    "i49goovgc8d214dbipv8o6504l": {
+      "true_label": 0,
+      "p_bot": 0.6149404467763128,
+      "predicted_at_0_5": 1,
+      "predicted_at_validation_threshold": 0,
+      "novelty_score": 2.527177572250366,
+      "flagged_novel": true
+    },
+    "8ikvavmgf5jc51c5goirm6gd5i": {
+      "true_label": 0,
+      "p_bot": 0.611865016745358,
+      "predicted_at_0_5": 1,
+      "predicted_at_validation_threshold": 0,
+      "novelty_score": 2.2471137046813965,
+      "flagged_novel": true
+    },
+    "euj4q1fvb0h7sgca0ngnkb88gs": {
+      "true_label": 0,
+      "p_bot": 0.6109254690317008,
+      "predicted_at_0_5": 1,
+      "predicted_at_validation_threshold": 0,
+      "novelty_score": 2.1608035564422607,
+      "flagged_novel": true
+    },
+    "0oa2dua3mli7mrr32c0gd4o0i2": {
+      "true_label": 0,
+      "p_bot": 0.6106264157728716,
+      "predicted_at_0_5": 1,
+      "predicted_at_validation_threshold": 0,
+      "novelty_score": 2.1055853366851807,
+      "flagged_novel": false
+    },
+    "nkoa2dl20gbqn2vrse8rol2vr6": {
+      "true_label": 0,
+      "p_bot": 0.6116670017892664,
+      "predicted_at_0_5": 1,
+      "predicted_at_validation_threshold": 0,
+      "novelty_score": 2.156054735183716,
+      "flagged_novel": true
+    },
+    "7jbhkuigmbeo5m7ei6h4eefrmk": {
+      "true_label": 0,
+      "p_bot": 0.6146458620205522,
+      "predicted_at_0_5": 1,
+      "predicted_at_validation_threshold": 0,
+      "novelty_score": 2.4769740104675293,
+      "flagged_novel": true
+    },
+    "ognvhdn35j9b11cnclf6ej5gsj": {
+      "true_label": 0,
+      "p_bot": 0.613979572057724,
+      "predicted_at_0_5": 1,
+      "predicted_at_validation_threshold": 0,
+      "novelty_score": 2.3782877922058105,
+      "flagged_novel": true
+    },
+    "dpo8vpnhg6ca53pj9di78t9513": {
+      "true_label": 0,
+      "p_bot": 0.6167198412120343,
+      "predicted_at_0_5": 1,
+      "predicted_at_validation_threshold": 0,
+      "novelty_score": 2.6594769954681396,
+      "flagged_novel": true
+    },
+    "jfmilo33fin84baeh3k6bcnh3v": {
+      "true_label": 1,
+      "p_bot": 0.6225994427998861,
+      "predicted_at_0_5": 1,
+      "predicted_at_validation_threshold": 0,
+      "novelty_score": 0.6257078051567078,
+      "flagged_novel": false
+    },
+    "6gftqgk6qqkipsecbrvk0mtr5h": {
+      "true_label": 1,
+      "p_bot": 0.6226524673402309,
+      "predicted_at_0_5": 1,
+      "predicted_at_validation_threshold": 0,
+      "novelty_score": 0.236463725566864,
+      "flagged_novel": false
+    },
+    "84q2klr0foifmc69684fjvafqa": {
+      "true_label": 1,
+      "p_bot": 0.6227377129323555,
+      "predicted_at_0_5": 1,
+      "predicted_at_validation_threshold": 1,
+      "novelty_score": 0.22777262330055237,
+      "flagged_novel": false
+    },
+    "scep2a1a2l1tjoc5dqlche5mqq": {
+      "true_label": 1,
+      "p_bot": 0.6226164652751043,
+      "predicted_at_0_5": 1,
+      "predicted_at_validation_threshold": 0,
+      "novelty_score": 0.30709242820739746,
+      "flagged_novel": false
+    },
+    "qg5jilensjo45f7koo4cvrouqn": {
+      "true_label": 1,
+      "p_bot": 0.622703040050248,
+      "predicted_at_0_5": 1,
+      "predicted_at_validation_threshold": 1,
+      "novelty_score": 0.3853652775287628,
+      "flagged_novel": false
+    },
+    "kd4h7t2e50hpl0uv1pdbcsoe4n": {
+      "true_label": 1,
+      "p_bot": 0.6226996311119625,
+      "predicted_at_0_5": 1,
+      "predicted_at_validation_threshold": 1,
+      "novelty_score": 0.287607878446579,
+      "flagged_novel": false
+    },
+    "sjr20ddno9sftolk2ofmqoskmf": {
+      "true_label": 1,
+      "p_bot": 0.6225457866986592,
+      "predicted_at_0_5": 1,
+      "predicted_at_validation_threshold": 0,
+      "novelty_score": 0.42499494552612305,
+      "flagged_novel": false
+    },
+    "5hv5h86d5hnph965gtsjskmtu0": {
+      "true_label": 1,
+      "p_bot": 0.62272405340558,
+      "predicted_at_0_5": 1,
+      "predicted_at_validation_threshold": 1,
+      "novelty_score": 0.37118610739707947,
+      "flagged_novel": false
+    },
+    "2s8fa1s8oe1rqsf0ddm7m9q7da": {
+      "true_label": 1,
+      "p_bot": 0.6226477082818747,
+      "predicted_at_0_5": 1,
+      "predicted_at_validation_threshold": 0,
+      "novelty_score": 0.414476215839386,
+      "flagged_novel": false
+    },
+    "qb9nte3m02m5iennt4e7mg7caf": {
+      "true_label": 1,
+      "p_bot": 0.6226494154509377,
+      "predicted_at_0_5": 1,
+      "predicted_at_validation_threshold": 0,
+      "novelty_score": 0.49372991919517517,
+      "flagged_novel": false
+    },
+    "0ht0u328t4mkgi01sp7mm07e01": {
+      "true_label": 1,
+      "p_bot": 0.6225635465234518,
+      "predicted_at_0_5": 1,
+      "predicted_at_validation_threshold": 0,
+      "novelty_score": 0.6710030436515808,
+      "flagged_novel": false
+    },
+    "r4qbc8d0f23m1oi2jeplnl7k3q": {
+      "true_label": 1,
+      "p_bot": 0.6226857690250173,
+      "predicted_at_0_5": 1,
+      "predicted_at_validation_threshold": 1,
+      "novelty_score": 0.3749426305294037,
+      "flagged_novel": false
+    },
+    "dne20ji4gjh7i5k19nueps0biu": {
+      "true_label": 1,
+      "p_bot": 0.6225659756556802,
+      "predicted_at_0_5": 1,
+      "predicted_at_validation_threshold": 0,
+      "novelty_score": 0.7746419906616211,
+      "flagged_novel": false
+    },
+    "u89p7qigo3rvvgm0vgs06hk8sc": {
+      "true_label": 1,
+      "p_bot": 0.6227531270547346,
+      "predicted_at_0_5": 1,
+      "predicted_at_validation_threshold": 1,
+      "novelty_score": 0.34617793560028076,
+      "flagged_novel": false
+    },
+    "0sejj3er3n0v1sfjv2jbnhaav4": {
+      "true_label": 1,
+      "p_bot": 0.6224206976774262,
+      "predicted_at_0_5": 1,
+      "predicted_at_validation_threshold": 0,
+      "novelty_score": 0.5626806616783142,
+      "flagged_novel": false
+    }
+  },
+  "novelty_on_known_domain_test": {
+    "flagged_sessions": 14,
+    "total_sessions": 30,
+    "flag_rate": 0.4666666666666667,
+    "mean_score": 1.47486013174057,
+    "max_score": 2.950502872467041,
+    "interpretation": "Known-domain holdout only; this estimates in-domain novelty false alarms, not unseen-generator detection."
+  }
+}

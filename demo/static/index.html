@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Central Library | Kestrel Institute of Technology</title>
+<style>
+  :root {
+    --navy: #1b2a4a; --navy-2: #24365d; --maroon: #7a1f2b; --ink: #222; --muted: #5f6368;
+    --line: #d6d9de; --soft: #f3f4f6; --link: #1a4f9c; --ok: #2e7d32; --warn: #b26a00;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: #fff; color: var(--ink); }
+  body { font: 14px/1.55 "Segoe UI", Tahoma, Arial, sans-serif; }
+  a { color: var(--link); }
+  a:hover { color: var(--maroon); }
+  h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; font-weight: normal; color: var(--navy); }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 16px; }
+
+  /* top utility strip */
+  .util { background: var(--navy); color: #cfd6e4; font-size: 12px; }
+  .util .wrap { display: flex; flex-wrap: wrap; gap: 6px 18px; padding-top: 6px; padding-bottom: 6px; }
+  .util a { color: #fff; text-decoration: none; }
+  .util a:hover { text-decoration: underline; color: #fff; }
+  .util .right { margin-left: auto; display: flex; gap: 18px; }
+
+  /* masthead */
+  .mast { border-bottom: 3px solid var(--maroon); }
+  .mast .wrap { display: flex; align-items: center; gap: 14px; padding-top: 14px; padding-bottom: 12px; }
+  .mast .name { line-height: 1.2; }
+  .mast .name b { display: block; font: normal 26px Georgia, serif; color: var(--navy); }
+  .mast .name span { color: var(--muted); font-size: 13px; }
+
+  /* primary nav */
+  .nav { background: var(--soft); border-bottom: 1px solid var(--line); }
+  .nav ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; }
+  .nav li a { display: block; padding: 10px 16px; color: var(--navy); text-decoration: none; font-weight: 600; font-size: 13px; }
+  .nav li a:hover { background: #e4e7ec; color: var(--navy); }
+  .nav li:first-child a { padding-left: 0; }
+
+  /* search */
+  .search { background: #eef1f6; border: 1px solid var(--line); padding: 16px 18px 12px; margin: 18px 0 6px; }
+  .tabs { display: flex; flex-wrap: wrap; gap: 2px; margin-bottom: 8px; }
+  .tabs button { border: 1px solid var(--line); border-bottom: none; background: #e3e7ee; padding: 5px 12px;
+                 font: inherit; font-size: 13px; cursor: pointer; color: var(--navy); }
+  .tabs button.on { background: #fff; font-weight: 600; }
+  .searchrow { display: flex; gap: 6px; }
+  .searchrow input { flex: 1; min-width: 0; font: inherit; padding: 8px 10px; border: 1px solid #9aa3b2; }
+  .btn { font: inherit; padding: 7px 14px; border: 1px solid #9aa3b2; background: #fff; color: var(--navy); cursor: pointer; }
+  .btn.go { background: var(--maroon); border-color: var(--maroon); color: #fff; }
+  .btn:hover { filter: brightness(0.95); }
+  .search .hint { font-size: 12px; color: var(--muted); margin-top: 8px; }
+
+  /* layout */
+  .cols { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 28px; margin: 18px 0 40px; }
+  h2 { font-size: 21px; margin: 18px 0 8px; border-bottom: 1px solid var(--line); padding-bottom: 4px; }
+  .news { list-style: none; margin: 0; padding: 0; }
+  .news li { padding: 10px 0; border-bottom: 1px dotted var(--line); }
+  .news .date { color: var(--muted); font-size: 12px; }
+  .news p { margin: 2px 0 0; }
+  table { border-collapse: collapse; width: 100%; font-size: 13px; }
+  th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { background: var(--soft); font-weight: 600; color: var(--navy); }
+  .callno { font-family: Consolas, monospace; font-size: 12px; color: #444; }
+  .avail { color: var(--ok); } .loan { color: var(--warn); }
+  .box { border: 1px solid var(--line); margin-bottom: 16px; }
+  .box h3 { margin: 0; padding: 7px 10px; background: var(--navy); color: #fff; font-size: 15px; }
+  .box .in { padding: 10px; }
+  .box ul { margin: 0; padding-left: 18px; }
+  .box li { margin: 3px 0; }
+  .field { margin-bottom: 8px; }
+  .field label { display: block; font-size: 12px; color: var(--muted); }
+  .field input, .field select { width: 100%; font: inherit; padding: 5px 6px; border: 1px solid #9aa3b2; }
+  .notice { background: #fff8e1; border-left: 4px solid #e0a800; padding: 8px 12px; margin: 14px 0; font-size: 13px; }
+  footer { background: var(--navy); color: #cfd6e4; font-size: 12px; }
+  footer .wrap { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; padding-top: 20px; padding-bottom: 70px; }
+  footer a { color: #fff; }
+  footer b { color: #fff; display: block; margin-bottom: 4px; }
+  .flash { outline: 2px solid var(--maroon); outline-offset: 2px; }
+  @media (max-width: 760px) { .cols { grid-template-columns: 1fr; } .util .right { margin-left: 0; } }
+
+  /* activity-check widget (demo) */
+  #panel { position: fixed; right: 14px; bottom: 14px; width: min(270px, calc(100vw - 28px)); z-index: 20; background: #fff;
+           border: 1px solid #b9c0cc; box-shadow: 0 2px 8px rgba(0,0,0,0.15); font-size: 12px; }
+  #panel .head { display: flex; justify-content: space-between; align-items: center; padding: 6px 10px;
+                 background: var(--soft); border-bottom: 1px solid var(--line); color: var(--navy); font-weight: 600; }
+  #panel .head button { border: none; background: none; cursor: pointer; color: var(--muted); font-size: 12px; }
+  #panel .body { padding: 10px; }
+  #status { display: flex; align-items: center; gap: 8px; font-size: 15px; font-weight: 600; }
+  #dot { width: 10px; height: 10px; border-radius: 50%; background: #9aa0a6; flex: none; }
+  #status.human #dot { background: var(--ok); } #status.bot #dot { background: #c62828; }
+  #status.unsure #dot { background: #e0a800; }
+  #status.bot { color: #c62828; }
+  #sub { color: var(--muted); margin: 2px 0 8px 18px; min-height: 16px; }
+  .meter { position: relative; height: 6px; background: #e6e8eb; margin: 3px 0 2px; }
+  .meter .fill { position: absolute; left: 0; top: 0; bottom: 0; width: 0; background: var(--navy-2); transition: width 0.2s; }
+  .meter .thr { position: absolute; top: -3px; bottom: -3px; width: 2px; background: var(--maroon); }
+  .model { margin-bottom: 6px; }
+  .model .name { display: flex; justify-content: space-between; color: #444; }
+  #details { display: none; border-top: 1px solid var(--line); margin-top: 8px; padding-top: 8px; }
+  #panel.open #details { display: block; }
+  #spark { width: 100%; height: 40px; background: var(--soft); margin: 4px 0; }
+  #panel .actions { display: flex; gap: 6px; margin-top: 8px; flex-wrap: wrap; }
+  #panel .actions .btn { font-size: 12px; padding: 4px 8px; flex: 1; }
+  #panel .adv { display: none; }
+  #panel.advanced .adv { display: inline-block; }
+  #msg { color: var(--muted); margin-top: 6px; min-height: 14px; }
+  #panel.min .body { display: none; }
+  #fakecursor { position: absolute; width: 18px; height: 18px; pointer-events: none; z-index: 30; display: none; }
+</style>
+</head>
+<body>
+
+<div class="util">
+  <div class="wrap">
+    <a href="#" data-target>Kestrel Institute of Technology</a>
+    <span>Open today: 8:00 am – 11:00 pm</span>
+    <div class="right">
+      <a href="#" data-target>Ask a Librarian</a>
+      <a href="#" data-target>My Account</a>
+      <a href="#" data-target>Sign in</a>
+    </div>
+  </div>
+</div>
+
+<div class="mast">
+  <div class="wrap">
+    <svg width="46" height="52" viewBox="0 0 46 52" aria-hidden="true">
+      <path d="M2 2 H44 V30 C44 42 34 48 23 51 C12 48 2 42 2 30 Z" fill="#1b2a4a"/>
+      <path d="M9 14 H21 V36 H9 Z M25 14 H37 V36 H25 Z" fill="none" stroke="#fff" stroke-width="2"/>
+      <path d="M23 10 V40" stroke="#c9a227" stroke-width="2"/>
+    </svg>
+    <div class="name"><b>Central Library</b><span>Kestrel Institute of Technology</span></div>
+  </div>
+</div>
+
+<div class="nav">
+  <div class="wrap">
+    <ul>
+      <li><a href="#" data-target>Search &amp; Find</a></li>
+      <li><a href="#" data-target>Borrowing</a></li>
+      <li><a href="#" data-target>Research Support</a></li>
+      <li><a href="#" data-target>Study Spaces</a></li>
+      <li><a href="#" data-target>E-Resources</a></li>
+      <li><a href="#" data-target>About</a></li>
+    </ul>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="search">
+    <div class="tabs">
+      <button class="on" data-target>Everything</button>
+      <button data-target>Books</button>
+      <button data-target>Articles</button>
+      <button data-target>Journals</button>
+      <button data-target>Databases</button>
+    </div>
+    <div class="searchrow">
+      <input id="q" placeholder="Title, author, subject or ISBN" data-target>
+      <button class="btn go" data-target>Search</button>
+    </div>
+    <div class="hint">
+      <a href="#" data-target>Advanced search</a> &nbsp;|&nbsp; Popular:
+      <a href="#" data-target>IEEE Xplore</a>,
+      <a href="#" data-target>ScienceDirect</a>,
+      <a href="#" data-target>Previous year question papers</a>
+    </div>
+  </div>
+
+  <div class="notice">The 2nd floor reading hall will be closed on Saturday 14 November for maintenance. Silent study is available in the annexe.</div>
+
+  <div class="cols">
+    <div>
+      <h2>Library news</h2>
+      <ul class="news">
+        <li><span class="date">6 November 2026</span>
+          <p><a href="#" data-target>Extended hours during end-semester examinations</a> — the main building stays open until 1:00 am from 16 November to 4 December.</p></li>
+        <li><span class="date">30 October 2026</span>
+          <p><a href="#" data-target>Workshop: writing a literature review</a> — Thursday 12 November, 4:00 pm, Seminar Room 2. Registration required.</p></li>
+        <li><span class="date">21 October 2026</span>
+          <p><a href="#" data-target>Trial access to an additional engineering e-book collection</a> until 31 December. Feedback welcome at the reference desk.</p></li>
+        <li><span class="date">9 October 2026</span>
+          <p><a href="#" data-target>Plagiarism-check service for thesis submissions</a> — submit through your department coordinator.</p></li>
+      </ul>
+
+      <h2>Recently added to the collection</h2>
+      <table>
+        <thead><tr><th>Title</th><th>Call number</th><th>Status</th></tr></thead>
+        <tbody id="books"></tbody>
+      </table>
+      <p style="font-size:12px;color:var(--muted)">Showing 8 of 214 titles added this month. <a href="#" data-target>See all new arrivals</a></p>
+
+      <h2>Borrowing at a glance</h2>
+      <p>Undergraduate students may borrow up to 4 books for 14 days; postgraduate students and research scholars up to 8 books for 30 days.
+         Items may be renewed twice online unless reserved by another reader. Reference books, theses and current journal issues are for in-library use only.
+         Overdue charges are ₹2 per book per day. Lost or damaged items must be replaced or paid for at current price.</p>
+      <p><a href="#" data-target>Full borrowing rules</a> · <a href="#" data-target>Renew my loans</a> · <a href="#" data-target>Request an item from another library</a></p>
+    </div>
+
+    <aside>
+      <div class="box">
+        <h3>Opening hours</h3>
+        <div class="in">
+          <table>
+            <tr><td>Mon – Fri</td><td>8:00 am – 11:00 pm</td></tr>
+            <tr><td>Saturday</td><td>9:00 am – 8:00 pm</td></tr>
+            <tr><td>Sunday</td><td>10:00 am – 6:00 pm</td></tr>
+            <tr><td>Holidays</td><td>Closed</td></tr>
+          </table>
+        </div>
+      </div>
+
+      <div class="box">
+        <h3>Book a discussion room</h3>
+        <div class="in">
+          <form onsubmit="return false">
+            <div class="field"><label>Roll number</label><input data-target></div>
+            <div class="field"><label>Room</label>
+              <select data-target><option>DR-1 (4 seats)</option><option>DR-2 (6 seats)</option><option>DR-3 (8 seats, projector)</option></select></div>
+            <div class="field"><label>Date</label><input type="date" data-target></div>
+            <div class="field"><label>Slot</label>
+              <select data-target><option>9:00 – 11:00</option><option>11:00 – 13:00</option><option>14:00 – 16:00</option><option>16:00 – 18:00</option></select></div>
+            <button class="btn go" data-target>Check availability</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="box">
+        <h3>Quick links</h3>
+        <div class="in">
+          <ul>
+            <li><a href="#" data-target>Remote access (VPN) guide</a></li>
+            <li><a href="#" data-target>Institute repository</a></li>
+            <li><a href="#" data-target>Reference management (Zotero)</a></li>
+            <li><a href="#" data-target>Pay library dues</a></li>
+            <li><a href="#" data-target>Suggest a book for purchase</a></li>
+          </ul>
+        </div>
+      </div>
+    </aside>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap">
+    <div><b>Central Library</b>Kestrel Institute of Technology<br>Academic Block C, Ground Floor</div>
+    <div><b>Contact</b>Circulation desk: ext. 2140<br>Reference desk: ext. 2145</div>
+    <div><b>Follow</b><a href="#" data-target>Library newsletter</a><br><a href="#" data-target>Feedback form</a></div>
+    <div>Page last updated 6 November 2026</div>
+  </div>
+</footer>
+
+<svg id="fakecursor" viewBox="0 0 18 18"><path d="M1 1 L1 15 L5 11 L8 17 L10 16 L7 10 L13 10 Z" fill="#111" stroke="#fff" stroke-width="1"/></svg>
+
+<div id="panel">
+  <div class="head"><span>Mouse activity check</span><button id="btnMin" title="Minimise">–</button></div>
+  <div class="body">
+    <div id="status" class="idle"><span id="dot"></span><span id="verdict">Waiting for movement</span></div>
+    <div id="sub">Use the page normally.</div>
+    <div class="actions">
+      <button class="btn" id="btnBot">Simulate a bot</button>
+      <button class="btn" id="btnMore">Details</button>
+    </div>
+    <div id="details">
+      <div id="models"></div>
+      <canvas id="spark" width="248" height="40"></canvas>
+      <div style="color:var(--muted)">Bot score over the last 30 s. Red mark = alert threshold.</div>
+      <div class="actions">
+        <button class="btn" id="btnCal" title="Learn your normal movement for 30 s and set the alert threshold from it">Calibrate (30 s)</button>
+        <button class="btn adv" id="botHuman">Bot with human timing</button>
+        <button class="btn adv" id="btnRec">Record 2 min</button>
+      </div>
+      <div id="cal" style="color:var(--muted);margin-top:4px"></div>
+    </div>
+    <div id="msg"></div>
+  </div>
+</div>
+
+<script src="bots.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
